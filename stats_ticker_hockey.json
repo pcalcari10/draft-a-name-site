@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:01:39.017Z",
+  "generatedAt": "2026-11-30T22:15:21.022Z",
   "season": "20262027",
   "seasonTotals": {
     "C": [
@@ -58,6 +58,15 @@
         "pun": "Celebrini Time"
       },
       {
+        "id": "timsttzle_ott",
+        "first": "Tim",
+        "last": "Stützle",
+        "team": "OTT",
+        "pos": "C",
+        "pts": 34,
+        "pun": "Tim Stützle and the Fantasy Machine"
+      },
+      {
         "id": "austonmatthews_tor",
         "first": "Auston",
         "last": "Matthews",
@@ -74,15 +83,6 @@
         "pos": "C",
         "pts": 34,
         "pun": "Scheifele's Fantasy Fortress"
-      },
-      {
-        "id": "timsttzle_ott",
-        "first": "Tim",
-        "last": "Stützle",
-        "team": "OTT",
-        "pos": "C",
-        "pts": 33,
-        "pun": "Tim Stützle and the Fantasy Machine"
       },
       {
         "id": "mikaelgranlund_ana",
@@ -478,15 +478,6 @@
         "pun": "Sergachev's Fantasy Fortress"
       },
       {
-        "id": "romanjosi_nsh",
-        "first": "Roman",
-        "last": "Josi",
-        "team": "NSH",
-        "pos": "D",
-        "pts": 26,
-        "pun": "The Outlaw Josi Wales"
-      },
-      {
         "id": "sethjones_fla",
         "first": "Seth",
         "last": "Jones",
@@ -494,6 +485,15 @@
         "pos": "D",
         "pts": 26,
         "pun": "Jones's Fantasy Fortress"
+      },
+      {
+        "id": "romanjosi_nsh",
+        "first": "Roman",
+        "last": "Josi",
+        "team": "NSH",
+        "pos": "D",
+        "pts": 26,
+        "pun": "The Outlaw Josi Wales"
       },
       {
         "id": "devontoews_col",
@@ -624,6 +624,15 @@
         "pun": "Kochetkov's Fantasy Fortress"
       },
       {
+        "id": "linusullmark_ott",
+        "first": "Linus",
+        "last": "Ullmark",
+        "team": "OTT",
+        "pos": "G",
+        "pts": 14,
+        "pun": "Ullmark's Fantasy Fortress"
+      },
+      {
         "id": "mackenzieblackwood_col",
         "first": "Mackenzie",
         "last": "Blackwood",
@@ -631,15 +640,6 @@
         "pos": "G",
         "pts": 13,
         "pun": "Mackenzie of House Blackwood"
-      },
-      {
-        "id": "linusullmark_ott",
-        "first": "Linus",
-        "last": "Ullmark",
-        "team": "OTT",
-        "pos": "G",
-        "pts": 13,
-        "pun": "Ullmark's Fantasy Fortress"
       },
       {
         "id": "andreivasilevskiy_tbl",
@@ -690,10 +690,375 @@
   },
   "weekStart": "2026-11-30",
   "thisWeek": {
-    "C": [],
-    "LW": [],
-    "RW": [],
-    "D": [],
-    "G": []
+    "C": [
+      {
+        "id": "shanepinto_ott",
+        "first": "Shane",
+        "last": "Pinto",
+        "team": "OTT",
+        "pos": "C",
+        "pts": 2,
+        "pun": "Pork and Pinto Beans"
+      },
+      {
+        "id": "mavrikbourque_dal",
+        "first": "Mavrik",
+        "last": "Bourque",
+        "team": "NSH",
+        "pos": "C",
+        "pts": 2,
+        "pun": "Bourque Wrench"
+      },
+      {
+        "id": "stevenstamkos_nsh",
+        "first": "Steven",
+        "last": "Stamkos",
+        "team": "NSH",
+        "pos": "C",
+        "pts": 2,
+        "pun": "The Stamkos Slayers"
+      },
+      {
+        "id": "timsttzle_ott",
+        "first": "Tim",
+        "last": "Stützle",
+        "team": "OTT",
+        "pos": "C",
+        "pts": 1,
+        "pun": "Tim Stützle and the Fantasy Machine"
+      },
+      {
+        "id": "dylancozens_ott",
+        "first": "Dylan",
+        "last": "Cozens",
+        "team": "OTT",
+        "pos": "C",
+        "pts": 1,
+        "pun": "Cozens's Fantasy Fortress"
+      },
+      {
+        "id": "ryanoreilly_nsh",
+        "first": "Ryan",
+        "last": "O'Reilly",
+        "team": "NSH",
+        "pos": "C",
+        "pts": 1,
+        "pun": "O, O, O, O’Reilly"
+      },
+      {
+        "id": "nickcousins_ott",
+        "first": "Nick",
+        "last": "Cousins",
+        "team": "OTT",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Cousins's Fantasy Fortress"
+      },
+      {
+        "id": "stephenhalliday_ott",
+        "first": "Stephen",
+        "last": "Halliday",
+        "team": "OTT",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Stephen Vibes Only"
+      },
+      {
+        "id": "ridlygreig_ott",
+        "first": "Ridly",
+        "last": "Greig",
+        "team": "OTT",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Greig's Fantasy Fortress"
+      },
+      {
+        "id": "alexanderkerfoot_uta",
+        "first": "Alexander",
+        "last": "Kerfoot",
+        "team": "NSH",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Fruit By The Kerfoot"
+      },
+      {
+        "id": "shanewright_sea",
+        "first": "Shane",
+        "last": "Wright",
+        "team": "NSH",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Matt Du-Shane Wright"
+      },
+      {
+        "id": "jackdrury_col",
+        "first": "Jack",
+        "last": "Drury",
+        "team": "NSH",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Drury's Fantasy Fortress"
+      },
+      {
+        "id": "rosscolton_col",
+        "first": "Ross",
+        "last": "Colton",
+        "team": "NSH",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Colton's Fantasy Fortress"
+      },
+      {
+        "id": "jonathanmarchessault_nsh",
+        "first": "Jonathan",
+        "last": "Marchessault",
+        "team": "NSH",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Marchessault With A Deadly Weapon"
+      },
+      {
+        "id": "adamedstrom_nyr",
+        "first": "Adam",
+        "last": "Edstrom",
+        "team": "NSH",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Edstrom's Fantasy Fortress"
+      }
+    ],
+    "LW": [
+      {
+        "id": "fabianzetterlund_ott",
+        "first": "Fabian",
+        "last": "Zetterlund",
+        "team": "OTT",
+        "pos": "LW",
+        "pts": 1,
+        "pun": "Zetterlund's Fantasy Fortress"
+      },
+      {
+        "id": "andreburakovsky_chi",
+        "first": "Andre",
+        "last": "Burakovsky",
+        "team": "OTT",
+        "pos": "LW",
+        "pts": 0,
+        "pun": "Burakovsky's Fantasy Fortress"
+      },
+      {
+        "id": "filipforsberg_nsh",
+        "first": "Filip",
+        "last": "Forsberg",
+        "team": "NSH",
+        "pos": "LW",
+        "pts": 0,
+        "pun": "Filip Use The Forceberg"
+      },
+      {
+        "id": "nilshoglander_van",
+        "first": "Nils",
+        "last": "Hoglander",
+        "team": "NSH",
+        "pos": "LW",
+        "pts": 0,
+        "pun": "Hoglander's Fantasy Fortress"
+      },
+      {
+        "id": "reidschaefer_nsh",
+        "first": "Reid",
+        "last": "Schaefer",
+        "team": "NSH",
+        "pos": "LW",
+        "pts": 0,
+        "pun": "Schaefer's Fantasy Fortress"
+      }
+    ],
+    "RW": [
+      {
+        "id": "philiptomasino_ott",
+        "first": "Philip",
+        "last": "Tomasino",
+        "team": "OTT",
+        "pos": "RW",
+        "pts": 1,
+        "pun": "In Tomasino We Trust"
+      },
+      {
+        "id": "drakebatherson_ott",
+        "first": "Drake",
+        "last": "Batherson",
+        "team": "OTT",
+        "pos": "RW",
+        "pts": 0,
+        "pun": "Bed, Batherson & Beyond"
+      },
+      {
+        "id": "michaelamadio_ott",
+        "first": "Michael",
+        "last": "Amadio",
+        "team": "OTT",
+        "pos": "RW",
+        "pts": 0,
+        "pun": "Amadio's Fantasy Fortress"
+      },
+      {
+        "id": "claudegiroux_ott",
+        "first": "Claude",
+        "last": "Giroux",
+        "team": "OTT",
+        "pos": "RW",
+        "pts": 0,
+        "pun": "The Giroux Gladiators"
+      }
+    ],
+    "D": [
+      {
+        "id": "artemzub_ott",
+        "first": "Artem",
+        "last": "Zub",
+        "team": "OTT",
+        "pos": "D",
+        "pts": 1,
+        "pun": "Zub's Fantasy Fortress"
+      },
+      {
+        "id": "nikolasmatinpalo_ott",
+        "first": "Nikolas",
+        "last": "Matinpalo",
+        "team": "OTT",
+        "pos": "D",
+        "pts": 1,
+        "pun": "Matinpalo's Fantasy Fortress"
+      },
+      {
+        "id": "tylerkleven_ott",
+        "first": "Tyler",
+        "last": "Kleven",
+        "team": "OTT",
+        "pos": "D",
+        "pts": 1,
+        "pun": "A mistake plus Tyler Kleven gets you home by 7"
+      },
+      {
+        "id": "bradyskjei_nsh",
+        "first": "Brady",
+        "last": "Skjei",
+        "team": "NSH",
+        "pos": "D",
+        "pts": 1,
+        "pun": "Skjai It Ain’t So"
+      },
+      {
+        "id": "jordanspence_ott",
+        "first": "Jordan",
+        "last": "Spence",
+        "team": "OTT",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Spence's Fantasy Fortress"
+      },
+      {
+        "id": "thomaschabot_ott",
+        "first": "Thomas",
+        "last": "Chabot",
+        "team": "OTT",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Chabot's Fantasy Fortress"
+      },
+      {
+        "id": "jakesanderson_ott",
+        "first": "Jake",
+        "last": "Sanderson",
+        "team": "OTT",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Jake Sanderson Sisters"
+      },
+      {
+        "id": "adamwilsby_nsh",
+        "first": "Adam",
+        "last": "Wilsby",
+        "team": "NSH",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Wilsby's Fantasy Fortress"
+      },
+      {
+        "id": "jaydenstruble_mtl",
+        "first": "Jayden",
+        "last": "Struble",
+        "team": "NSH",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Struble's Fantasy Fortress"
+      },
+      {
+        "id": "nicolashague_nsh",
+        "first": "Nicolas",
+        "last": "Hague",
+        "team": "NSH",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Hague's Fantasy Fortress"
+      },
+      {
+        "id": "nickperbix_nsh",
+        "first": "Nick",
+        "last": "Perbix",
+        "team": "NSH",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Perbix's Fantasy Fortress"
+      },
+      {
+        "id": "romanjosi_nsh",
+        "first": "Roman",
+        "last": "Josi",
+        "team": "NSH",
+        "pos": "D",
+        "pts": 0,
+        "pun": "The Outlaw Josi Wales"
+      }
+    ],
+    "G": [
+      {
+        "id": "samuelersson_phi",
+        "first": "Samuel",
+        "last": "Ersson",
+        "team": "OTT",
+        "pos": "G",
+        "pts": 0,
+        "pun": "Ersson's Fantasy Fortress"
+      },
+      {
+        "id": "linusullmark_ott",
+        "first": "Linus",
+        "last": "Ullmark",
+        "team": "OTT",
+        "pos": "G",
+        "pts": 0,
+        "pun": "Ullmark's Fantasy Fortress"
+      },
+      {
+        "id": "justusannunen_nsh",
+        "first": "Justus",
+        "last": "Annunen",
+        "team": "NSH",
+        "pos": "G",
+        "pts": 0,
+        "pun": "The Justus League"
+      },
+      {
+        "id": "juusesaros_nsh",
+        "first": "Juuse",
+        "last": "Saros",
+        "team": "NSH",
+        "pos": "G",
+        "pts": 0,
+        "pun": "Gin and Juuse"
+      }
+    ]
   }
 }
