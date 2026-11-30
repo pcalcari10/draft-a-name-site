@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:39:23.965Z",
+  "generatedAt": "2026-11-30T04:58:08.292Z",
   "season": "2026",
   "week": 12,
   "thisWeek": {
@@ -77,6 +77,15 @@
         "pun": "Jonesing for A Title"
       },
       {
+        "id": "deshaunwatson_cle",
+        "first": "Deshaun",
+        "last": "Watson",
+        "team": "CLE",
+        "pos": "QB",
+        "pts": 17.4,
+        "pun": "Watson Clinic"
+      },
+      {
         "id": "samdarnold_sea",
         "first": "Sam",
         "last": "Darnold",
@@ -102,15 +111,6 @@
         "pos": "QB",
         "pts": 16.4,
         "pun": "Long Arm of the Lawrence"
-      },
-      {
-        "id": "tommydevito_ne",
-        "first": "Tommy",
-        "last": "DeVito",
-        "team": "NE",
-        "pos": "QB",
-        "pts": 15.7,
-        "pun": "Tommy DeVito and the Fantasy Machine"
       }
     ],
     "RB": [
@@ -304,6 +304,15 @@
         "pun": "Keeping Up With the Jones"
       },
       {
+        "id": "ashtonjeanty_lv",
+        "first": "Ashton",
+        "last": "Jeanty",
+        "team": "LV",
+        "pos": "RB",
+        "pts": 13.8,
+        "pun": "Fire and Ashton"
+      },
+      {
         "id": "jordanmason_min",
         "first": "Jordan",
         "last": "Mason",
@@ -320,15 +329,6 @@
         "pos": "RB",
         "pts": 11.9,
         "pun": "The Etienne Express"
-      },
-      {
-        "id": "zachcharbonnet_sea",
-        "first": "Zach",
-        "last": "Charbonnet",
-        "team": "SEA",
-        "pos": "RB",
-        "pts": 10,
-        "pun": "Glass of Charbonnet"
       }
     ],
     "WR": [
@@ -632,6 +632,15 @@
         "pun": "Truth & Kelcequences"
       },
       {
+        "id": "haroldfanninjr_cle",
+        "first": "Harold",
+        "last": "Fannin",
+        "team": "CLE",
+        "pos": "TE",
+        "pts": 10.9,
+        "pun": "Fannin Fodder"
+      },
+      {
         "id": "brentonstrange_jac",
         "first": "Brenton",
         "last": "Strange",
@@ -648,15 +657,6 @@
         "pos": "TE",
         "pts": 9.9,
         "pun": "Eli Vibes Only"
-      },
-      {
-        "id": "hunterhenry_ne",
-        "first": "Hunter",
-        "last": "Henry",
-        "team": "NE",
-        "pos": "TE",
-        "pts": 8.8,
-        "pun": "Henry's Bulldozers"
       }
     ],
     "K": [
@@ -695,6 +695,15 @@
         "pos": "K",
         "pts": 14,
         "pun": "Straight Outta Shrader"
+      },
+      {
+        "id": "mattgay_lv",
+        "first": "Matt",
+        "last": "Gay",
+        "team": "LV",
+        "pos": "K",
+        "pts": 13,
+        "pun": "Matt's Excellent Adventure"
       },
       {
         "id": "jakeelliott_phi",
@@ -740,15 +749,6 @@
         "pos": "K",
         "pts": 10,
         "pun": "Riley Patterson and the Fantasy Machine"
-      },
-      {
-        "id": "brandonaubrey_dal",
-        "first": "Brandon",
-        "last": "Aubrey",
-        "team": "DAL",
-        "pos": "K",
-        "pts": 9,
-        "pun": "Aubrey'd Up and Ready"
       }
     ]
   },
@@ -946,6 +946,15 @@
         "pun": "50 Shades of D'Andre"
       },
       {
+        "id": "ashtonjeanty_lv",
+        "first": "Ashton",
+        "last": "Jeanty",
+        "team": "LV",
+        "pos": "RB",
+        "pts": 191.4,
+        "pun": "Fire and Ashton"
+      },
+      {
         "id": "derrickhenry_bal",
         "first": "Derrick",
         "last": "Henry",
@@ -953,15 +962,6 @@
         "pos": "RB",
         "pts": 190,
         "pun": "King Henry's Court"
-      },
-      {
-        "id": "ashtonjeanty_lv",
-        "first": "Ashton",
-        "last": "Jeanty",
-        "team": "LV",
-        "pos": "RB",
-        "pts": 186.5,
-        "pun": "Fire and Ashton"
       },
       {
         "id": "kyrenwilliams_lar",
@@ -1077,7 +1077,7 @@
         "last": "Judkins",
         "team": "CLE",
         "pos": "RB",
-        "pts": 116.5,
+        "pts": 116.8,
         "pun": "Quinshon & Chill"
       }
     ],
@@ -1281,6 +1281,15 @@
         "pun": "All Throws Lead to Rome"
       },
       {
+        "id": "tretucker_lv",
+        "first": "Tre",
+        "last": "Tucker",
+        "team": "LV",
+        "pos": "WR",
+        "pts": 121.6,
+        "pun": "Tucker'd Up and Ready"
+      },
+      {
         "id": "devontasmith_phi",
         "first": "DeVonta",
         "last": "Smith",
@@ -1288,15 +1297,6 @@
         "pos": "WR",
         "pts": 121.1,
         "pun": "DeVonta's Inferno"
-      },
-      {
-        "id": "michaelwilson_ari",
-        "first": "Michael",
-        "last": "Wilson",
-        "team": "ARI",
-        "pos": "WR",
-        "pts": 120.7,
-        "pun": "WILSON!🏐"
       }
     ],
     "TE": [
@@ -1351,7 +1351,7 @@
         "last": "Fannin",
         "team": "CLE",
         "pos": "TE",
-        "pts": 123.5,
+        "pts": 129.3,
         "pun": "Fannin Fodder"
       },
       {
@@ -1461,7 +1461,7 @@
         "last": "Gay",
         "team": "LV",
         "pos": "K",
-        "pts": 108,
+        "pts": 115,
         "pun": "Matt's Excellent Adventure"
       },
       {
