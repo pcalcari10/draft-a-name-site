@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:53:51.772Z",
+  "generatedAt": "2026-12-02T06:43:48.894Z",
   "season": "20262027",
   "seasonTotals": {
     "C": [
@@ -9,7 +9,7 @@
         "last": "McDavid",
         "team": "EDM",
         "pos": "C",
-        "pts": 62,
+        "pts": 64,
         "pun": "McDavid's Marvels"
       },
       {
@@ -18,7 +18,7 @@
         "last": "Draisaitl",
         "team": "EDM",
         "pos": "C",
-        "pts": 50,
+        "pts": 51,
         "pun": "Leon Night Riders"
       },
       {
@@ -49,22 +49,22 @@
         "pun": "The Matthews Mavericks"
       },
       {
-        "id": "jackhughes_njd",
-        "first": "Jack",
-        "last": "Hughes",
-        "team": "NJD",
-        "pos": "C",
-        "pts": 35,
-        "pun": "The Jack Hughes Your Daddy?"
-      },
-      {
         "id": "macklincelebrini_sjs",
         "first": "Macklin",
         "last": "Celebrini",
         "team": "SJS",
         "pos": "C",
-        "pts": 35,
+        "pts": 36,
         "pun": "Celebrini Time"
+      },
+      {
+        "id": "jackhughes_njd",
+        "first": "Jack",
+        "last": "Hughes",
+        "team": "NJD",
+        "pos": "C",
+        "pts": 36,
+        "pun": "The Jack Hughes Your Daddy?"
       },
       {
         "id": "markscheifele_wpg",
@@ -146,7 +146,7 @@
         "last": "Kaprizov",
         "team": "MIN",
         "pos": "LW",
-        "pts": 49,
+        "pts": 50,
         "pun": "Kirill the Thrill"
       },
       {
@@ -164,8 +164,17 @@
         "last": "Tkachuk",
         "team": "FLA",
         "pos": "LW",
-        "pts": 35,
+        "pts": 36,
         "pun": "What the Tkachuk?!"
+      },
+      {
+        "id": "mattboldy_min",
+        "first": "Matt",
+        "last": "Boldy",
+        "team": "MIN",
+        "pos": "LW",
+        "pts": 35,
+        "pun": "Boldy Statement"
       },
       {
         "id": "cuttergauthier_ana",
@@ -186,15 +195,6 @@
         "pun": "Robertson Report"
       },
       {
-        "id": "mattboldy_min",
-        "first": "Matt",
-        "last": "Boldy",
-        "team": "MIN",
-        "pos": "LW",
-        "pts": 33,
-        "pun": "Boldy Statement"
-      },
-      {
         "id": "filipforsberg_nsh",
         "first": "Filip",
         "last": "Forsberg",
@@ -202,6 +202,15 @@
         "pos": "LW",
         "pts": 29,
         "pun": "Filip Use The Forceberg"
+      },
+      {
+        "id": "bradytkachuk_ott",
+        "first": "Brady",
+        "last": "Tkachuk",
+        "team": "FLA",
+        "pos": "LW",
+        "pts": 28,
+        "pun": "What the Tkachuk?!"
       },
       {
         "id": "artturilehkonen_col",
@@ -222,13 +231,13 @@
         "pun": "Lucas Everybody Loves Raymond"
       },
       {
-        "id": "bradytkachuk_ott",
-        "first": "Brady",
-        "last": "Tkachuk",
-        "team": "FLA",
+        "id": "artemipanarin_nyr",
+        "first": "Artemi",
+        "last": "Panarin",
+        "team": "LAK",
         "pos": "LW",
         "pts": 26,
-        "pun": "What the Tkachuk?!"
+        "pun": "The Panarin Powerhouse"
       },
       {
         "id": "brandonhagel_tbl",
@@ -240,13 +249,22 @@
         "pun": "Hagel's Fantasy Fortress"
       },
       {
-        "id": "artemipanarin_nyr",
-        "first": "Artemi",
-        "last": "Panarin",
-        "team": "LAK",
+        "id": "jesperbratt_njd",
+        "first": "Jesper",
+        "last": "Bratt",
+        "team": "NJD",
         "pos": "LW",
-        "pts": 25,
-        "pun": "The Panarin Powerhouse"
+        "pts": 24,
+        "pun": "Original Brattwurst"
+      },
+      {
+        "id": "joelfarabee_cgy",
+        "first": "Joel",
+        "last": "Farabee",
+        "team": "CGY",
+        "pos": "LW",
+        "pts": 23,
+        "pun": "The Farabee's Knees"
       },
       {
         "id": "zachbenson_buf",
@@ -256,27 +274,18 @@
         "pos": "LW",
         "pts": 23,
         "pun": "Zach Benson and Beaker"
-      },
-      {
-        "id": "jesperbratt_njd",
-        "first": "Jesper",
-        "last": "Bratt",
-        "team": "NJD",
-        "pos": "LW",
-        "pts": 23,
-        "pun": "Original Brattwurst"
-      },
-      {
-        "id": "alexislafrenire_nyr",
-        "first": "Alexis",
-        "last": "Lafrenière",
-        "team": "NYR",
-        "pos": "LW",
-        "pts": 22,
-        "pun": "Lafrenière's Fantasy Fortress"
       }
     ],
     "RW": [
+      {
+        "id": "mikkorantanen_dal",
+        "first": "Mikko",
+        "last": "Rantanen",
+        "team": "DAL",
+        "pos": "RW",
+        "pts": 33,
+        "pun": "Rantanen Claus"
+      },
       {
         "id": "nikitakucherov_tbl",
         "first": "Nikita",
@@ -285,6 +294,15 @@
         "pos": "RW",
         "pts": 33,
         "pun": "The Kucherov Kings"
+      },
+      {
+        "id": "mitchmarner_vgk",
+        "first": "Mitch",
+        "last": "Marner",
+        "team": "VGK",
+        "pos": "RW",
+        "pts": 33,
+        "pun": "Marner's Farm"
       },
       {
         "id": "davidpastrnak_bos",
@@ -296,22 +314,13 @@
         "pun": "Pasta La Vista"
       },
       {
-        "id": "mitchmarner_vgk",
-        "first": "Mitch",
-        "last": "Marner",
-        "team": "VGK",
-        "pos": "RW",
-        "pts": 32,
-        "pun": "Marner's Farm"
-      },
-      {
-        "id": "mikkorantanen_dal",
-        "first": "Mikko",
-        "last": "Rantanen",
-        "team": "DAL",
+        "id": "beckettsennecke_ana",
+        "first": "Beckett",
+        "last": "Sennecke",
+        "team": "ANA",
         "pos": "RW",
         "pts": 31,
-        "pun": "Rantanen Claus"
+        "pun": "Sennecke's Fantasy Fortress"
       },
       {
         "id": "claytonkeller_uta",
@@ -321,15 +330,6 @@
         "pos": "RW",
         "pts": 31,
         "pun": "Natural Born Keller"
-      },
-      {
-        "id": "beckettsennecke_ana",
-        "first": "Beckett",
-        "last": "Sennecke",
-        "team": "ANA",
-        "pos": "RW",
-        "pts": 29,
-        "pun": "Sennecke's Fantasy Fortress"
       },
       {
         "id": "brockboeser_van",
@@ -420,7 +420,7 @@
         "last": "Bouchard",
         "team": "EDM",
         "pos": "D",
-        "pts": 45,
+        "pts": 46,
         "pun": "Bouchard's Fantasy Fortress"
       },
       {
@@ -433,6 +433,24 @@
         "pun": "The Quinn Hughes Cruise Control"
       },
       {
+        "id": "calemakar_col",
+        "first": "Cale",
+        "last": "Makar",
+        "team": "COL",
+        "pos": "D",
+        "pts": 29,
+        "pun": "Makar Attacks"
+      },
+      {
+        "id": "jacksonlacombe_ana",
+        "first": "Jackson",
+        "last": "LaCombe",
+        "team": "ANA",
+        "pos": "D",
+        "pts": 29,
+        "pun": "LaCombe Your Hair"
+      },
+      {
         "id": "adamfox_nyr",
         "first": "Adam",
         "last": "Fox",
@@ -442,22 +460,13 @@
         "pun": "Fox in the Box"
       },
       {
-        "id": "jacksonlacombe_ana",
-        "first": "Jackson",
-        "last": "LaCombe",
-        "team": "ANA",
-        "pos": "D",
-        "pts": 28,
-        "pun": "LaCombe Your Hair"
-      },
-      {
-        "id": "calemakar_col",
-        "first": "Cale",
-        "last": "Makar",
-        "team": "COL",
+        "id": "sethjones_fla",
+        "first": "Seth",
+        "last": "Jones",
+        "team": "FLA",
         "pos": "D",
         "pts": 27,
-        "pun": "Makar Attacks"
+        "pun": "Jones's Fantasy Fortress"
       },
       {
         "id": "matthewschaefer_nyi",
@@ -476,15 +485,6 @@
         "pos": "D",
         "pts": 26,
         "pun": "Sergachev's Fantasy Fortress"
-      },
-      {
-        "id": "sethjones_fla",
-        "first": "Seth",
-        "last": "Jones",
-        "team": "FLA",
-        "pos": "D",
-        "pts": 26,
-        "pun": "Jones's Fantasy Fortress"
       },
       {
         "id": "romanjosi_nsh",
@@ -573,7 +573,7 @@
         "last": "Hutson",
         "team": "WSH",
         "pos": "D",
-        "pts": 19,
+        "pts": 20,
         "pun": "Cole Vibes Only"
       },
       {
@@ -602,7 +602,7 @@
         "last": "Wallstedt",
         "team": "MIN",
         "pos": "G",
-        "pts": 16,
+        "pts": 17,
         "pun": "Wallstedt's Fantasy Fortress"
       },
       {
@@ -611,8 +611,17 @@
         "last": "Oettinger",
         "team": "DAL",
         "pos": "G",
-        "pts": 14,
+        "pts": 15,
         "pun": "Oettinger's Fantasy Fortress"
+      },
+      {
+        "id": "mackenzieblackwood_col",
+        "first": "Mackenzie",
+        "last": "Blackwood",
+        "team": "COL",
+        "pos": "G",
+        "pts": 14,
+        "pun": "Mackenzie of House Blackwood"
       },
       {
         "id": "pyotrkochetkov_car",
@@ -633,15 +642,6 @@
         "pun": "Ullmark's Fantasy Fortress"
       },
       {
-        "id": "mackenzieblackwood_col",
-        "first": "Mackenzie",
-        "last": "Blackwood",
-        "team": "COL",
-        "pos": "G",
-        "pts": 13,
-        "pun": "Mackenzie of House Blackwood"
-      },
-      {
         "id": "andreivasilevskiy_tbl",
         "first": "Andrei",
         "last": "Vasilevskiy",
@@ -651,13 +651,13 @@
         "pun": "Vasi and Desist"
       },
       {
-        "id": "joelhofer_stl",
-        "first": "Joel",
-        "last": "Hofer",
-        "team": "STL",
+        "id": "devonlevi_edm",
+        "first": "Devon",
+        "last": "Levi",
+        "team": "EDM",
         "pos": "G",
-        "pts": 11,
-        "pun": "Hofer's Fantasy Fortress"
+        "pts": 12,
+        "pun": "Devon Vibes Only"
       },
       {
         "id": "ilyasorokin_nyi",
@@ -669,6 +669,15 @@
         "pun": "Aaron Sorokin"
       },
       {
+        "id": "joelhofer_stl",
+        "first": "Joel",
+        "last": "Hofer",
+        "team": "STL",
+        "pos": "G",
+        "pts": 11,
+        "pun": "Hofer's Fantasy Fortress"
+      },
+      {
         "id": "jeremyswayman_bos",
         "first": "Jeremy",
         "last": "Swayman",
@@ -676,21 +685,30 @@
         "pos": "G",
         "pts": 11,
         "pun": "The Swayman Show"
-      },
-      {
-        "id": "devonlevi_edm",
-        "first": "Devon",
-        "last": "Levi",
-        "team": "EDM",
-        "pos": "G",
-        "pts": 11,
-        "pun": "Devon Vibes Only"
       }
     ]
   },
   "weekStart": "2026-11-30",
   "thisWeek": {
     "C": [
+      {
+        "id": "samreinhart_fla",
+        "first": "Sam",
+        "last": "Reinhart",
+        "team": "FLA",
+        "pos": "C",
+        "pts": 3,
+        "pun": "Reinhart of the Matter"
+      },
+      {
+        "id": "wyattjohnston_dal",
+        "first": "Wyatt",
+        "last": "Johnston",
+        "team": "DAL",
+        "pos": "C",
+        "pts": 3,
+        "pun": "Johnston's Fantasy Fortress"
+      },
       {
         "id": "shanepinto_ott",
         "first": "Shane",
@@ -746,85 +764,67 @@
         "pun": "Straight Outta Frondell"
       },
       {
-        "id": "timsttzle_ott",
-        "first": "Tim",
-        "last": "Stützle",
-        "team": "OTT",
-        "pos": "C",
-        "pts": 1,
-        "pun": "Tim Stützle and the Fantasy Machine"
-      },
-      {
-        "id": "dylancozens_ott",
-        "first": "Dylan",
-        "last": "Cozens",
-        "team": "OTT",
-        "pos": "C",
-        "pts": 1,
-        "pun": "Cozens's Fantasy Fortress"
-      },
-      {
-        "id": "ryanoreilly_nsh",
+        "id": "ryanstrome_ana",
         "first": "Ryan",
-        "last": "O'Reilly",
-        "team": "NSH",
+        "last": "Strome",
+        "team": "CGY",
         "pos": "C",
-        "pts": 1,
-        "pun": "O, O, O, O’Reilly"
+        "pts": 2,
+        "pun": "Strome's Fantasy Fortress"
       },
       {
-        "id": "jordanstaal_car",
-        "first": "Jordan",
-        "last": "Staal",
-        "team": "CAR",
+        "id": "sambennett_fla",
+        "first": "Sam",
+        "last": "Bennett",
+        "team": "FLA",
         "pos": "C",
-        "pts": 1,
-        "pun": "Staaled Out"
+        "pts": 2,
+        "pun": "Bennett's Fantasy Fortress"
       },
       {
-        "id": "sebastianaho_car",
-        "first": "Sebastian",
-        "last": "Aho",
-        "team": "CAR",
+        "id": "aleksanderbarkov_fla",
+        "first": "Aleksander",
+        "last": "Barkov",
+        "team": "FLA",
         "pos": "C",
-        "pts": 1,
-        "pun": "Aho My God!"
+        "pts": 2,
+        "pun": "The Barkov Battalion"
       },
       {
-        "id": "charliecoyle_cbj",
-        "first": "Charlie",
-        "last": "Coyle",
-        "team": "CBJ",
+        "id": "nicohischier_njd",
+        "first": "Nico",
+        "last": "Hischier",
+        "team": "NJD",
         "pos": "C",
-        "pts": 1,
-        "pun": "Coyle N Strike"
+        "pts": 2,
+        "pun": "Hischier's Fantasy Fortress"
       },
       {
-        "id": "adamfantilli_cbj",
-        "first": "Adam",
-        "last": "Fantilli",
-        "team": "CBJ",
+        "id": "nazemkadri_cgy",
+        "first": "Nazem",
+        "last": "Kadri",
+        "team": "COL",
         "pos": "C",
-        "pts": 1,
-        "pun": "Fantilli's Fantasy Fortress"
+        "pts": 2,
+        "pun": "Kadri Ishmael"
       },
       {
-        "id": "kentjohnson_cbj",
-        "first": "Kent",
-        "last": "Johnson",
-        "team": "CBJ",
+        "id": "markkastelic_bos",
+        "first": "Mark",
+        "last": "Kastelic",
+        "team": "BOS",
         "pos": "C",
-        "pts": 1,
-        "pun": "Johnson's Fantasy Fortress"
+        "pts": 2,
+        "pun": "Kastelic's Fantasy Fortress"
       },
       {
-        "id": "jackwilliams_cbj",
-        "first": "Jack",
-        "last": "Williams",
-        "team": "CBJ",
+        "id": "seankuraly_bos",
+        "first": "Sean",
+        "last": "Kuraly",
+        "team": "BOS",
         "pos": "C",
-        "pts": 1,
-        "pun": "Williams's Fantasy Fortress"
+        "pts": 2,
+        "pun": "Kuraly's Fantasy Fortress"
       }
     ],
     "LW": [
@@ -836,6 +836,24 @@
         "pos": "LW",
         "pts": 3,
         "pun": "Taylor Hall & Oates"
+      },
+      {
+        "id": "bradytkachuk_ott",
+        "first": "Brady",
+        "last": "Tkachuk",
+        "team": "FLA",
+        "pos": "LW",
+        "pts": 3,
+        "pun": "What the Tkachuk?!"
+      },
+      {
+        "id": "gabriellandeskog_col",
+        "first": "Gabriel",
+        "last": "Landeskog",
+        "team": "COL",
+        "pos": "LW",
+        "pts": 3,
+        "pun": "One If By Landeskog"
       },
       {
         "id": "markjankowski_car",
@@ -854,6 +872,42 @@
         "pos": "LW",
         "pts": 2,
         "pun": "Knies's Fantasy Fortress"
+      },
+      {
+        "id": "joelfarabee_cgy",
+        "first": "Joel",
+        "last": "Farabee",
+        "team": "CGY",
+        "pos": "LW",
+        "pts": 2,
+        "pun": "The Farabee's Knees"
+      },
+      {
+        "id": "ilyaprotas_wsh",
+        "first": "Ilya",
+        "last": "Protas",
+        "team": "WSH",
+        "pos": "LW",
+        "pts": 2,
+        "pun": "Ilya Protas and the Fantasy Machine"
+      },
+      {
+        "id": "ivarstenberg_sjs",
+        "first": "Ivar",
+        "last": "Stenberg",
+        "team": "SJS",
+        "pos": "LW",
+        "pts": 2,
+        "pun": "Ivar Stenberg and the Fantasy Machine"
+      },
+      {
+        "id": "mattboldy_min",
+        "first": "Matt",
+        "last": "Boldy",
+        "team": "MIN",
+        "pos": "LW",
+        "pts": 2,
+        "pun": "Boldy Statement"
       },
       {
         "id": "fabianzetterlund_ott",
@@ -901,67 +955,13 @@
         "pun": "Mangiapane's Fantasy Fortress"
       },
       {
-        "id": "andreburakovsky_chi",
-        "first": "Andre",
-        "last": "Burakovsky",
-        "team": "OTT",
+        "id": "viktorarvidsson_bos",
+        "first": "Viktor",
+        "last": "Arvidsson",
+        "team": "DET",
         "pos": "LW",
-        "pts": 0,
-        "pun": "Burakovsky's Fantasy Fortress"
-      },
-      {
-        "id": "filipforsberg_nsh",
-        "first": "Filip",
-        "last": "Forsberg",
-        "team": "NSH",
-        "pos": "LW",
-        "pts": 0,
-        "pun": "Filip Use The Forceberg"
-      },
-      {
-        "id": "nilshoglander_van",
-        "first": "Nils",
-        "last": "Hoglander",
-        "team": "NSH",
-        "pos": "LW",
-        "pts": 0,
-        "pun": "Hoglander's Fantasy Fortress"
-      },
-      {
-        "id": "reidschaefer_nsh",
-        "first": "Reid",
-        "last": "Schaefer",
-        "team": "NSH",
-        "pos": "LW",
-        "pts": 0,
-        "pun": "Schaefer's Fantasy Fortress"
-      },
-      {
-        "id": "williamcarrier_car",
-        "first": "William",
-        "last": "Carrier",
-        "team": "CAR",
-        "pos": "LW",
-        "pts": 0,
-        "pun": "William Carrier Pigeon"
-      },
-      {
-        "id": "nicolasdeslauriers_phi",
-        "first": "Nicolas",
-        "last": "Deslauriers",
-        "team": "CAR",
-        "pos": "LW",
-        "pts": 0,
-        "pun": "Deslauriers's Fantasy Fortress"
-      },
-      {
-        "id": "ericrobinson_car",
-        "first": "Eric",
-        "last": "Robinson",
-        "team": "CAR",
-        "pos": "LW",
-        "pts": 0,
-        "pun": "Robinson's Fantasy Fortress"
+        "pts": 1,
+        "pun": "Arvidsson's Fantasy Fortress"
       }
     ],
     "RW": [
@@ -982,6 +982,69 @@
         "pos": "RW",
         "pts": 2,
         "pun": "In Kantserov We Trust"
+      },
+      {
+        "id": "simonholmstrom_nyi",
+        "first": "Simon",
+        "last": "Holmstrom",
+        "team": "NYI",
+        "pos": "RW",
+        "pts": 2,
+        "pun": "Holmstrom's Fantasy Fortress"
+      },
+      {
+        "id": "connorbrown_njd",
+        "first": "Connor",
+        "last": "Brown",
+        "team": "NJD",
+        "pos": "RW",
+        "pts": 2,
+        "pun": "Brown's Fantasy Fortress"
+      },
+      {
+        "id": "lukeevangelista_nsh",
+        "first": "Luke",
+        "last": "Evangelista",
+        "team": "NJD",
+        "pos": "RW",
+        "pts": 2,
+        "pun": "Tel Evangelista"
+      },
+      {
+        "id": "mikkorantanen_dal",
+        "first": "Mikko",
+        "last": "Rantanen",
+        "team": "DAL",
+        "pos": "RW",
+        "pts": 2,
+        "pun": "Rantanen Claus"
+      },
+      {
+        "id": "bobbybrink_phi",
+        "first": "Bobby",
+        "last": "Brink",
+        "team": "MIN",
+        "pos": "RW",
+        "pts": 2,
+        "pun": "Pushed To The Bobby Brink"
+      },
+      {
+        "id": "beckettsennecke_ana",
+        "first": "Beckett",
+        "last": "Sennecke",
+        "team": "ANA",
+        "pos": "RW",
+        "pts": 2,
+        "pun": "Sennecke's Fantasy Fortress"
+      },
+      {
+        "id": "alexlaferriere_lak",
+        "first": "Alex",
+        "last": "Laferriere",
+        "team": "LAK",
+        "pos": "RW",
+        "pts": 2,
+        "pun": "Laferriere's Fantasy Fortress"
       },
       {
         "id": "philiptomasino_ott",
@@ -1036,69 +1099,6 @@
         "pos": "RW",
         "pts": 1,
         "pun": "Blunt Foerster"
-      },
-      {
-        "id": "dylanguenther_uta",
-        "first": "Dylan",
-        "last": "Guenther",
-        "team": "UTA",
-        "pos": "RW",
-        "pts": 1,
-        "pun": "Guenther Centralperk"
-      },
-      {
-        "id": "drakebatherson_ott",
-        "first": "Drake",
-        "last": "Batherson",
-        "team": "OTT",
-        "pos": "RW",
-        "pts": 0,
-        "pun": "Bed, Batherson & Beyond"
-      },
-      {
-        "id": "michaelamadio_ott",
-        "first": "Michael",
-        "last": "Amadio",
-        "team": "OTT",
-        "pos": "RW",
-        "pts": 0,
-        "pun": "Amadio's Fantasy Fortress"
-      },
-      {
-        "id": "claudegiroux_ott",
-        "first": "Claude",
-        "last": "Giroux",
-        "team": "OTT",
-        "pos": "RW",
-        "pts": 0,
-        "pun": "The Giroux Gladiators"
-      },
-      {
-        "id": "andreisvechnikov_car",
-        "first": "Andrei",
-        "last": "Svechnikov",
-        "team": "CAR",
-        "pos": "RW",
-        "pts": 0,
-        "pun": "Stop Trying To Make Svech Happen"
-      },
-      {
-        "id": "taylorraddysh_nyr",
-        "first": "Taylor",
-        "last": "Raddysh",
-        "team": "NYR",
-        "pos": "RW",
-        "pts": 0,
-        "pun": "Raddysh's Fantasy Fortress"
-      },
-      {
-        "id": "paveldorofeyev_vgk",
-        "first": "Pavel",
-        "last": "Dorofeyev",
-        "team": "NYR",
-        "pos": "RW",
-        "pts": 0,
-        "pun": "Cassian An-Dorofeyev"
       }
     ],
     "D": [
@@ -1112,6 +1112,15 @@
         "pun": "Werenski Business"
       },
       {
+        "id": "stiansolberg_ana",
+        "first": "Stian",
+        "last": "Solberg",
+        "team": "ANA",
+        "pos": "D",
+        "pts": 3,
+        "pun": "Straight Outta Solberg"
+      },
+      {
         "id": "wyattkaiser_chi",
         "first": "Wyatt",
         "last": "Kaiser",
@@ -1119,6 +1128,24 @@
         "pos": "D",
         "pts": 2,
         "pun": "Kaiser's Fantasy Fortress"
+      },
+      {
+        "id": "calemakar_col",
+        "first": "Cale",
+        "last": "Makar",
+        "team": "COL",
+        "pos": "D",
+        "pts": 2,
+        "pun": "Makar Attacks"
+      },
+      {
+        "id": "brandonmontour_sea",
+        "first": "Brandon",
+        "last": "Montour",
+        "team": "SEA",
+        "pos": "D",
+        "pts": 2,
+        "pun": "How I Met Your Montour"
       },
       {
         "id": "artemzub_ott",
@@ -1254,33 +1281,6 @@
         "pos": "D",
         "pts": 1,
         "pun": "Taylor Pickled Raddysh"
-      },
-      {
-        "id": "nealpionk_wpg",
-        "first": "Neal",
-        "last": "Pionk",
-        "team": "WPG",
-        "pos": "D",
-        "pts": 1,
-        "pun": "Pionk's Fantasy Fortress"
-      },
-      {
-        "id": "jordanspence_ott",
-        "first": "Jordan",
-        "last": "Spence",
-        "team": "OTT",
-        "pos": "D",
-        "pts": 0,
-        "pun": "Spence's Fantasy Fortress"
-      },
-      {
-        "id": "thomaschabot_ott",
-        "first": "Thomas",
-        "last": "Chabot",
-        "team": "OTT",
-        "pos": "D",
-        "pts": 0,
-        "pun": "Chabot's Fantasy Fortress"
       }
     ],
     "G": [
