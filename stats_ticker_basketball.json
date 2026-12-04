@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:37:23.152Z",
+  "generatedAt": "2026-12-04T06:34:09.594Z",
   "season": "2026",
   "isLastSeason": false,
   "fantasyLeaders": {
@@ -1445,6 +1445,16 @@
         "pts": 83
       },
       {
+        "id": "darrynpeterson_uta",
+        "first": "Darryn",
+        "last": "Peterson",
+        "team": "UTA",
+        "pos": "PG",
+        "pun": "The Peterson Show",
+        "gp": 2,
+        "pts": 81.9
+      },
+      {
         "id": "boneshyland_min",
         "first": "Bones",
         "last": "Hyland",
@@ -1525,6 +1535,16 @@
         "pts": 65.4
       },
       {
+        "id": "keyontegeorge_uta",
+        "first": "Keyonte",
+        "last": "George",
+        "team": "UTA",
+        "pos": "PG",
+        "pun": "Keyonte Content",
+        "gp": 2,
+        "pts": 65.4
+      },
+      {
         "id": "joshgiddey_chi",
         "first": "Josh",
         "last": "Giddey",
@@ -1533,26 +1553,6 @@
         "pun": "Giddey Up",
         "gp": 2,
         "pts": 64.7
-      },
-      {
-        "id": "jamalshead_tor",
-        "first": "Jamal",
-        "last": "Shead",
-        "team": "TOR",
-        "pos": "PG",
-        "pun": "Shead-A-Palooza",
-        "gp": 2,
-        "pts": 62.2
-      },
-      {
-        "id": "kyrieirving_dal",
-        "first": "Kyrie",
-        "last": "Irving",
-        "team": "DAL",
-        "pos": "PG",
-        "pun": "Kyrie Irving Berlin",
-        "gp": 2,
-        "pts": 61.4
       }
     ],
     "SG": [
@@ -1739,6 +1739,16 @@
         "pts": 80.4
       },
       {
+        "id": "acebailey_uta",
+        "first": "Ace",
+        "last": "Bailey",
+        "team": "UTA",
+        "pos": "SF",
+        "pun": "Bailey'd Up and Ready",
+        "gp": 2,
+        "pts": 77.8
+      },
+      {
         "id": "kyshawngeorge_was",
         "first": "Kyshawn",
         "last": "George",
@@ -1757,6 +1767,16 @@
         "pun": "Jaden McDaniels and the Fantasy Machine",
         "gp": 2,
         "pts": 72.3
+      },
+      {
+        "id": "toumanicamara_por",
+        "first": "Toumani",
+        "last": "Camara",
+        "team": "POR",
+        "pos": "SF",
+        "pun": "Toumani & Chill",
+        "gp": 2,
+        "pts": 71.9
       },
       {
         "id": "mikalbridges_nyk",
@@ -1809,6 +1829,16 @@
         "pts": 56.4
       },
       {
+        "id": "bricesensabaugh_uta",
+        "first": "Brice",
+        "last": "Sensabaugh",
+        "team": "UTA",
+        "pos": "SF",
+        "pun": "Sensabaugh-tastic Voyage",
+        "gp": 2,
+        "pts": 56.3
+      },
+      {
         "id": "peytonwatson_cle",
         "first": "Peyton",
         "last": "Watson",
@@ -1827,39 +1857,19 @@
         "pun": "The Yin and Dieng",
         "gp": 2,
         "pts": 54.5
-      },
-      {
-        "id": "cameronjohnson_den",
-        "first": "Cameron",
-        "last": "Johnson",
-        "team": "DEN",
-        "pos": "SF",
-        "pun": "Cameron Johnson and the Fantasy Machine",
-        "gp": 2,
-        "pts": 52.2
-      },
-      {
-        "id": "julianchampagnie_sas",
-        "first": "Julian",
-        "last": "Champagnie",
-        "team": "SAS",
-        "pos": "SF",
-        "pun": "The Champagnie Show",
-        "gp": 2,
-        "pts": 52
-      },
-      {
-        "id": "franzwagner_orl",
-        "first": "Franz",
-        "last": "Wagner",
-        "team": "ORL",
-        "pos": "SF",
-        "pun": "Franz Ferdinand Wagner",
-        "gp": 1,
-        "pts": 51.4
       }
     ],
     "PF": [
+      {
+        "id": "deniavdija_por",
+        "first": "Deni",
+        "last": "Avdija",
+        "team": "POR",
+        "pos": "PF",
+        "pun": "Avdija-A-Palooza",
+        "gp": 2,
+        "pts": 108.1
+      },
       {
         "id": "zionwilliamson_nop",
         "first": "Zion",
@@ -1999,16 +2009,6 @@
         "pun": "Jabari The Hutt",
         "gp": 2,
         "pts": 59
-      },
-      {
-        "id": "milesbridges_phx",
-        "first": "Miles",
-        "last": "Bridges",
-        "team": "PHX",
-        "pos": "PF",
-        "pun": "Miles Bridges Of Madison County",
-        "gp": 2,
-        "pts": 59
       }
     ],
     "C": [
@@ -2043,6 +2043,16 @@
         "pts": 81.6
       },
       {
+        "id": "donovanclingan_por",
+        "first": "Donovan",
+        "last": "Clingan",
+        "team": "POR",
+        "pos": "C",
+        "pun": "Donovan & Chill",
+        "gp": 2,
+        "pts": 80.4
+      },
+      {
         "id": "jarrettallen_cle",
         "first": "Jarrett",
         "last": "Allen",
@@ -2071,6 +2081,16 @@
         "pun": "Jalen's Excellent Adventure",
         "gp": 2,
         "pts": 68.2
+      },
+      {
+        "id": "jaxsonhayes_uta",
+        "first": "Jaxson",
+        "last": "Hayes",
+        "team": "UTA",
+        "pos": "C",
+        "pun": "Hayes-A-Palooza",
+        "gp": 2,
+        "pts": 65
       },
       {
         "id": "jakobpoeltl_tor",
@@ -2141,26 +2161,6 @@
         "pun": "Day'Ron Come And Me Wanna Go Home",
         "gp": 2,
         "pts": 55.8
-      },
-      {
-        "id": "nazreid_cha",
-        "first": "Naz",
-        "last": "Reid",
-        "team": "CHA",
-        "pos": "C",
-        "pun": "All Reid, No Filler",
-        "gp": 2,
-        "pts": 54.1
-      },
-      {
-        "id": "derikqueen_nop",
-        "first": "Derik",
-        "last": "Queen",
-        "team": "NOP",
-        "pos": "C",
-        "pun": "Queen Happens",
-        "gp": 2,
-        "pts": 53.8
       }
     ]
   },
@@ -2279,6 +2279,20 @@
         "bpg": 0.5
       },
       {
+        "id": "darrynpeterson_uta",
+        "first": "Darryn",
+        "last": "Peterson",
+        "team": "UTA",
+        "pos": "PG",
+        "pun": "The Peterson Show",
+        "gp": 2,
+        "ppg": 20.5,
+        "apg": 3.5,
+        "rpg": 3.5,
+        "spg": 1.5,
+        "bpg": 4
+      },
+      {
         "id": "jalenbrunson_nyk",
         "first": "Jalen",
         "last": "Brunson",
@@ -2321,20 +2335,6 @@
         "bpg": 0
       },
       {
-        "id": "darrynpeterson_uta",
-        "first": "Darryn",
-        "last": "Peterson",
-        "team": "UTA",
-        "pos": "PG",
-        "pun": "The Peterson Show",
-        "gp": 1,
-        "ppg": 19,
-        "apg": 4,
-        "rpg": 5,
-        "spg": 2,
-        "bpg": 2
-      },
-      {
         "id": "jamesharden_cle",
         "first": "James",
         "last": "Harden",
@@ -2349,32 +2349,32 @@
         "bpg": 0
       },
       {
-        "id": "deaaronfox_sas",
-        "first": "De'Aaron",
-        "last": "Fox",
-        "team": "SAS",
+        "id": "keyontegeorge_uta",
+        "first": "Keyonte",
+        "last": "George",
+        "team": "UTA",
         "pos": "PG",
-        "pun": "De'Aaron on the Side of Caution",
+        "pun": "Keyonte Content",
         "gp": 2,
-        "ppg": 18,
-        "apg": 5,
+        "ppg": 18.5,
+        "apg": 4,
         "rpg": 3.5,
-        "spg": 0,
-        "bpg": 1.5
+        "spg": 2,
+        "bpg": 0
       },
       {
-        "id": "dariusgarland_lac",
-        "first": "Darius",
-        "last": "Garland",
-        "team": "LAC",
+        "id": "scoothenderson_por",
+        "first": "Scoot",
+        "last": "Henderson",
+        "team": "POR",
         "pos": "PG",
-        "pun": "Darius Vibes Only",
+        "pun": "Scoot Troop",
         "gp": 2,
-        "ppg": 18,
-        "apg": 7.5,
-        "rpg": 2.5,
-        "spg": 0.5,
-        "bpg": 0
+        "ppg": 18.5,
+        "apg": 2,
+        "rpg": 3,
+        "spg": 1.5,
+        "bpg": 1
       }
     ],
     "SG": [
@@ -2605,34 +2605,6 @@
         "bpg": 0
       },
       {
-        "id": "acebailey_uta",
-        "first": "Ace",
-        "last": "Bailey",
-        "team": "UTA",
-        "pos": "SF",
-        "pun": "Bailey'd Up and Ready",
-        "gp": 1,
-        "ppg": 26,
-        "apg": 0,
-        "rpg": 6,
-        "spg": 3,
-        "bpg": 1
-      },
-      {
-        "id": "toumanicamara_por",
-        "first": "Toumani",
-        "last": "Camara",
-        "team": "POR",
-        "pos": "SF",
-        "pun": "Toumani & Chill",
-        "gp": 1,
-        "ppg": 26,
-        "apg": 0,
-        "rpg": 4,
-        "spg": 1,
-        "bpg": 0
-      },
-      {
         "id": "franzwagner_orl",
         "first": "Franz",
         "last": "Wagner",
@@ -2689,6 +2661,20 @@
         "bpg": 0
       },
       {
+        "id": "toumanicamara_por",
+        "first": "Toumani",
+        "last": "Camara",
+        "team": "POR",
+        "pos": "SF",
+        "pun": "Toumani & Chill",
+        "gp": 2,
+        "ppg": 22,
+        "apg": 0.5,
+        "rpg": 6,
+        "spg": 2.5,
+        "bpg": 0.5
+      },
+      {
         "id": "paulgeorge_bos",
         "first": "Paul",
         "last": "George",
@@ -2729,6 +2715,20 @@
         "rpg": 9,
         "spg": 1.5,
         "bpg": 0
+      },
+      {
+        "id": "acebailey_uta",
+        "first": "Ace",
+        "last": "Bailey",
+        "team": "UTA",
+        "pos": "SF",
+        "pun": "Bailey'd Up and Ready",
+        "gp": 2,
+        "ppg": 19.5,
+        "apg": 2,
+        "rpg": 7,
+        "spg": 3,
+        "bpg": 1
       },
       {
         "id": "kevindurant_hou",
@@ -2873,6 +2873,20 @@
         "bpg": 2.5
       },
       {
+        "id": "deniavdija_por",
+        "first": "Deni",
+        "last": "Avdija",
+        "team": "POR",
+        "pos": "PF",
+        "pun": "Avdija-A-Palooza",
+        "gp": 2,
+        "ppg": 23.5,
+        "apg": 8.5,
+        "rpg": 11.5,
+        "spg": 0.5,
+        "bpg": 1.5
+      },
+      {
         "id": "yaxellendeborg_gsw",
         "first": "Yaxel",
         "last": "Lendeborg",
@@ -2955,20 +2969,6 @@
         "rpg": 7,
         "spg": 1,
         "bpg": 0
-      },
-      {
-        "id": "deniavdija_por",
-        "first": "Deni",
-        "last": "Avdija",
-        "team": "POR",
-        "pos": "PF",
-        "pun": "Avdija-A-Palooza",
-        "gp": 1,
-        "ppg": 20,
-        "apg": 7,
-        "rpg": 15,
-        "spg": 1,
-        "bpg": 2
       },
       {
         "id": "juliusrandle_bkn",
@@ -3085,20 +3085,6 @@
         "bpg": 2
       },
       {
-        "id": "donovanclingan_por",
-        "first": "Donovan",
-        "last": "Clingan",
-        "team": "POR",
-        "pos": "C",
-        "pun": "Donovan & Chill",
-        "gp": 1,
-        "ppg": 17,
-        "apg": 3,
-        "rpg": 13,
-        "spg": 1,
-        "bpg": 3
-      },
-      {
         "id": "brooklopez_lac",
         "first": "Brook",
         "last": "Lopez",
@@ -3139,6 +3125,20 @@
         "rpg": 11.5,
         "spg": 0.5,
         "bpg": 0
+      },
+      {
+        "id": "donovanclingan_por",
+        "first": "Donovan",
+        "last": "Clingan",
+        "team": "POR",
+        "pos": "C",
+        "pun": "Donovan & Chill",
+        "gp": 2,
+        "ppg": 15,
+        "apg": 2,
+        "rpg": 13.5,
+        "spg": 0.5,
+        "bpg": 2.5
       },
       {
         "id": "joanberinger_min",
