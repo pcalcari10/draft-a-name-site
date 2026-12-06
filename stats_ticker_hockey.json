@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:01:23.905Z",
+  "generatedAt": "2026-12-06T17:44:48.082Z",
   "season": "20262027",
   "seasonTotals": {
     "C": [
@@ -692,15 +692,6 @@
   "thisWeek": {
     "C": [
       {
-        "id": "wyattjohnston_dal",
-        "first": "Wyatt",
-        "last": "Johnston",
-        "team": "DAL",
-        "pos": "C",
-        "pts": 7,
-        "pun": "Johnston's Fantasy Fortress"
-      },
-      {
         "id": "stevenstamkos_nsh",
         "first": "Steven",
         "last": "Stamkos",
@@ -825,6 +816,15 @@
         "pos": "C",
         "pts": 4,
         "pun": "Kadri Ishmael"
+      },
+      {
+        "id": "morgangeekie_bos",
+        "first": "Morgan",
+        "last": "Geekie",
+        "team": "BOS",
+        "pos": "C",
+        "pts": 4,
+        "pun": "Geekie's Fantasy Fortress"
       }
     ],
     "LW": [
@@ -901,15 +901,6 @@
         "pun": "One If By Landeskog"
       },
       {
-        "id": "jasonrobertson_dal",
-        "first": "Jason",
-        "last": "Robertson",
-        "team": "DAL",
-        "pos": "LW",
-        "pts": 4,
-        "pun": "Robertson Report"
-      },
-      {
         "id": "mattboldy_min",
         "first": "Matt",
         "last": "Boldy",
@@ -946,15 +937,6 @@
         "pun": "The Farabee's Knees"
       },
       {
-        "id": "liamohgren_min",
-        "first": "Liam",
-        "last": "Ohgren",
-        "team": "VAN",
-        "pos": "LW",
-        "pts": 3,
-        "pun": "Ohgren's Fantasy Fortress"
-      },
-      {
         "id": "masonmarchment_cbj",
         "first": "Mason",
         "last": "Marchment",
@@ -962,18 +944,27 @@
         "pos": "LW",
         "pts": 3,
         "pun": "Marchment Paper"
+      },
+      {
+        "id": "artturilehkonen_col",
+        "first": "Artturi",
+        "last": "Lehkonen",
+        "team": "COL",
+        "pos": "LW",
+        "pts": 3,
+        "pun": "Art For Artturi’s Sake"
+      },
+      {
+        "id": "jasonzucker_buf",
+        "first": "Jason",
+        "last": "Zucker",
+        "team": "BUF",
+        "pos": "LW",
+        "pts": 3,
+        "pun": "Zucker's Fantasy Fortress"
       }
     ],
     "RW": [
-      {
-        "id": "mikkorantanen_dal",
-        "first": "Mikko",
-        "last": "Rantanen",
-        "team": "DAL",
-        "pos": "RW",
-        "pts": 6,
-        "pun": "Rantanen Claus"
-      },
       {
         "id": "connorbrown_njd",
         "first": "Connor",
@@ -1020,15 +1011,6 @@
         "pun": "Blake's Fantasy Fortress"
       },
       {
-        "id": "jonathanlekkerimki_van",
-        "first": "Jonathan",
-        "last": "Lekkerimäki",
-        "team": "VAN",
-        "pos": "RW",
-        "pts": 4,
-        "pun": "Straight Outta Lekkerimäki"
-      },
-      {
         "id": "jjpeterka_uta",
         "first": "JJ",
         "last": "Peterka",
@@ -1036,15 +1018,6 @@
         "pos": "RW",
         "pts": 4,
         "pun": "Peterka's Fantasy Fortress"
-      },
-      {
-        "id": "dylanhryckowian_dal",
-        "first": "Dylan",
-        "last": "Hryckowian",
-        "team": "DAL",
-        "pos": "RW",
-        "pts": 4,
-        "pun": "Straight Outta Hryckowian"
       },
       {
         "id": "mitchmarner_vgk",
@@ -1099,6 +1072,33 @@
         "pos": "RW",
         "pts": 3,
         "pun": "Holmstrom's Fantasy Fortress"
+      },
+      {
+        "id": "jonathanlekkerimki_van",
+        "first": "Jonathan",
+        "last": "Lekkerimäki",
+        "team": "VAN",
+        "pos": "RW",
+        "pts": 3,
+        "pun": "Straight Outta Lekkerimäki"
+      },
+      {
+        "id": "ryanleonard_wsh",
+        "first": "Ryan",
+        "last": "Leonard",
+        "team": "WSH",
+        "pos": "RW",
+        "pts": 3,
+        "pun": "Leonard's Fantasy Fortress"
+      },
+      {
+        "id": "tomwilson_wsh",
+        "first": "Tom",
+        "last": "Wilson",
+        "team": "WSH",
+        "pos": "RW",
+        "pts": 3,
+        "pun": "Wilson's Fantasy Fortress"
       }
     ],
     "D": [
@@ -1182,15 +1182,6 @@
         "pos": "D",
         "pts": 3,
         "pun": "Jones's Fantasy Fortress"
-      },
-      {
-        "id": "filiphronek_van",
-        "first": "Filip",
-        "last": "Hronek",
-        "team": "VAN",
-        "pos": "D",
-        "pts": 3,
-        "pun": "Hronek's Fantasy Fortress"
       },
       {
         "id": "brentburns_col",
@@ -1281,6 +1272,15 @@
         "pos": "D",
         "pts": 2,
         "pun": "Miller's Fantasy Fortress"
+      },
+      {
+        "id": "seanwalker_car",
+        "first": "Sean",
+        "last": "Walker",
+        "team": "CAR",
+        "pos": "D",
+        "pts": 2,
+        "pun": "Sean Walker, Texas Ranger"
       }
     ],
     "G": [
