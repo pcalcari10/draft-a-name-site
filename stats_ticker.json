@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:38:31.693Z",
+  "generatedAt": "2026-12-07T03:48:20.560Z",
   "season": "2026",
   "week": 13,
   "thisWeek": {
@@ -32,6 +32,42 @@
         "pun": "Come and Get Your Love"
       },
       {
+        "id": "kirkcousins_lv",
+        "first": "Kirk",
+        "last": "Cousins",
+        "team": "LV",
+        "pos": "QB",
+        "pts": 22.7,
+        "pun": "I Married my Cousins"
+      },
+      {
+        "id": "joshallen_buf",
+        "first": "Josh",
+        "last": "Allen",
+        "team": "BUF",
+        "pos": "QB",
+        "pts": 22.7,
+        "pun": "Quit Joshin' Around"
+      },
+      {
+        "id": "bonix_den",
+        "first": "Bo",
+        "last": "Nix",
+        "team": "DEN",
+        "pos": "QB",
+        "pts": 22.4,
+        "pun": "Big Nix Energy"
+      },
+      {
+        "id": "kedonslovis_gb",
+        "first": "Kedon",
+        "last": "Slovis",
+        "team": "GB",
+        "pos": "QB",
+        "pts": 22.4,
+        "pun": "Kedon Vibes Only"
+      },
+      {
         "id": "shedeursanders_cle",
         "first": "Shedeur",
         "last": "Sanders",
@@ -39,6 +75,15 @@
         "pos": "QB",
         "pts": 21.9,
         "pun": "In Shedeur I Trust"
+      },
+      {
+        "id": "tommydevito_ne",
+        "first": "Tommy",
+        "last": "DeVito",
+        "team": "NE",
+        "pos": "QB",
+        "pts": 21.7,
+        "pun": "Tommy DeVito and the Fantasy Machine"
       },
       {
         "id": "calebwilliams_chi",
@@ -59,58 +104,13 @@
         "pun": "Mayfield of Dreams"
       },
       {
-        "id": "marcusmariota_was",
-        "first": "Marcus",
-        "last": "Mariota",
-        "team": "WAS",
+        "id": "bryceyoung_car",
+        "first": "Bryce",
+        "last": "Young",
+        "team": "CAR",
         "pos": "QB",
-        "pts": 19.5,
-        "pun": "Mariota-A-Palooza"
-      },
-      {
-        "id": "tommydevito_ne",
-        "first": "Tommy",
-        "last": "DeVito",
-        "team": "NE",
-        "pos": "QB",
-        "pts": 17.6,
-        "pun": "Tommy DeVito and the Fantasy Machine"
-      },
-      {
-        "id": "jjmccarthy_min",
-        "first": "J.J.",
-        "last": "McCarthy",
-        "team": "MIN",
-        "pos": "QB",
-        "pts": 16,
-        "pun": "All McCarthy, No Filler"
-      },
-      {
-        "id": "jaredgoff_det",
-        "first": "Jared",
-        "last": "Goff",
-        "team": "DET",
-        "pos": "QB",
-        "pts": 15.3,
-        "pun": "I'm About To Go Goff"
-      },
-      {
-        "id": "patrickmahomesii_kc",
-        "first": "Patrick",
-        "last": "Mahomes",
-        "team": "KC",
-        "pos": "QB",
-        "pts": 15.2,
-        "pun": "Sherlock Mahomes"
-      },
-      {
-        "id": "spencerrattler_no",
-        "first": "Spencer",
-        "last": "Rattler",
-        "team": "NO",
-        "pos": "QB",
-        "pts": 14.1,
-        "pun": "Rattler Your Cage"
+        "pts": 20.2,
+        "pun": "The Bryce Is Right"
       }
     ],
     "RB": [
@@ -124,6 +124,15 @@
         "pun": "Run CMC"
       },
       {
+        "id": "saquonbarkley_phi",
+        "first": "Saquon",
+        "last": "Barkley",
+        "team": "PHI",
+        "pos": "RB",
+        "pts": 23.8,
+        "pun": "Je Ne Saquon"
+      },
+      {
         "id": "jahmyrgibbs_det",
         "first": "Jahmyr",
         "last": "Gibbs",
@@ -133,13 +142,13 @@
         "pun": "Baby Back Gibbs"
       },
       {
-        "id": "saquonbarkley_phi",
-        "first": "Saquon",
-        "last": "Barkley",
-        "team": "PHI",
+        "id": "tylerallgeier_ari",
+        "first": "Tyler",
+        "last": "Allgeier",
+        "team": "ARI",
         "pos": "RB",
-        "pts": 21.5,
-        "pun": "Je Ne Saquon"
+        "pts": 21.8,
+        "pun": "Allgeier-tastic Voyage"
       },
       {
         "id": "buckyirving_tb",
@@ -160,6 +169,42 @@
         "pun": "Walker in the Park"
       },
       {
+        "id": "rjharvey_den",
+        "first": "RJ",
+        "last": "Harvey",
+        "team": "DEN",
+        "pos": "RB",
+        "pts": 17.6,
+        "pun": "Two Face"
+      },
+      {
+        "id": "aaronjonessr_min",
+        "first": "Aaron",
+        "last": "Jones",
+        "team": "MIN",
+        "pos": "RB",
+        "pts": 16.8,
+        "pun": "Keeping Up With the Jones"
+      },
+      {
+        "id": "jonahcoleman_den",
+        "first": "Jonah",
+        "last": "Coleman",
+        "team": "DEN",
+        "pos": "RB",
+        "pts": 16.3,
+        "pun": "In Coleman We Trust"
+      },
+      {
+        "id": "rhamondrestevenson_ne",
+        "first": "Rhamondre",
+        "last": "Stevenson",
+        "team": "NE",
+        "pos": "RB",
+        "pts": 15.6,
+        "pun": "Rhamondre The Giant"
+      },
+      {
         "id": "bijanrobinson_atl",
         "first": "Bijan",
         "last": "Robinson",
@@ -169,13 +214,13 @@
         "pun": "To Infinity and Bijan"
       },
       {
-        "id": "tylerallgeier_ari",
-        "first": "Tyler",
-        "last": "Allgeier",
-        "team": "ARI",
+        "id": "jamescookiii_buf",
+        "first": "James",
+        "last": "Cook",
+        "team": "BUF",
         "pos": "RB",
-        "pts": 14,
-        "pun": "Allgeier-tastic Voyage"
+        "pts": 14.3,
+        "pun": "James Cooked"
       },
       {
         "id": "travisetiennejr_no",
@@ -185,6 +230,15 @@
         "pos": "RB",
         "pts": 13.4,
         "pun": "The Etienne Express"
+      },
+      {
+        "id": "chubahubbard_car",
+        "first": "Chuba",
+        "last": "Hubbard",
+        "team": "CAR",
+        "pos": "RB",
+        "pts": 13.2,
+        "pun": "Chubawamba"
       },
       {
         "id": "blakecorum_lar",
@@ -214,6 +268,15 @@
         "pun": "The Pollard Express"
       },
       {
+        "id": "jordanmason_min",
+        "first": "Jordan",
+        "last": "Mason",
+        "team": "MIN",
+        "pos": "RB",
+        "pts": 11.5,
+        "pun": "Jordan Vibes Only"
+      },
+      {
         "id": "devinsingletary_nyg",
         "first": "Devin",
         "last": "Singletary",
@@ -241,6 +304,15 @@
         "pun": "Do Not Under-Estime my Power"
       },
       {
+        "id": "jaylenwarren_pit",
+        "first": "Jaylen",
+        "last": "Warren",
+        "team": "PIT",
+        "pos": "RB",
+        "pts": 10.5,
+        "pun": "This is Your Final Warren"
+      },
+      {
         "id": "quinshonjudkins_cle",
         "first": "Quinshon",
         "last": "Judkins",
@@ -257,81 +329,27 @@
         "pos": "RB",
         "pts": 10.3,
         "pun": "High-Speed Chase"
-      },
-      {
-        "id": "dylansampson_cle",
-        "first": "Dylan",
-        "last": "Sampson",
-        "team": "CLE",
-        "pos": "RB",
-        "pts": 10.1,
-        "pun": "Sampson Happens"
-      },
-      {
-        "id": "ameerabdullah_jax",
-        "first": "Ameer",
-        "last": "Abdullah",
-        "team": "JAC",
-        "pos": "RB",
-        "pts": 8.9,
-        "pun": "Abdullah-A-Palooza"
-      },
-      {
-        "id": "kylemonangai_chi",
-        "first": "Kyle",
-        "last": "Monangai",
-        "team": "CHI",
-        "pos": "RB",
-        "pts": 7.8,
-        "pun": "Kyle Monangai and the Fantasy Machine"
-      },
-      {
-        "id": "jordanmason_min",
-        "first": "Jordan",
-        "last": "Mason",
-        "team": "MIN",
-        "pos": "RB",
-        "pts": 7.1,
-        "pun": "Jordan Vibes Only"
-      },
-      {
-        "id": "sionevaki_det",
-        "first": "Sione",
-        "last": "Vaki",
-        "team": "DET",
-        "pos": "RB",
-        "pts": 6.4,
-        "pun": "Vaki of Fame"
-      },
-      {
-        "id": "rjharvey_den",
-        "first": "RJ",
-        "last": "Harvey",
-        "team": "DEN",
-        "pos": "RB",
-        "pts": 6.2,
-        "pun": "Two Face"
-      },
-      {
-        "id": "rhamondrestevenson_ne",
-        "first": "Rhamondre",
-        "last": "Stevenson",
-        "team": "NE",
-        "pos": "RB",
-        "pts": 6,
-        "pun": "Rhamondre The Giant"
-      },
-      {
-        "id": "emmettjohnson_kc",
-        "first": "Emmett",
-        "last": "Johnson",
-        "team": "KC",
-        "pos": "RB",
-        "pts": 6,
-        "pun": "Livin' on a Johnson"
       }
     ],
     "WR": [
+      {
+        "id": "justinjefferson_min",
+        "first": "Justin",
+        "last": "Jefferson",
+        "team": "MIN",
+        "pos": "WR",
+        "pts": 40.9,
+        "pun": "Carry On, My Wayward Jefferson"
+      },
+      {
+        "id": "patbryant_den",
+        "first": "Pat",
+        "last": "Bryant",
+        "team": "DEN",
+        "pos": "WR",
+        "pts": 31.5,
+        "pun": "Bryant-tastic Voyage"
+      },
       {
         "id": "carnelltate_ten",
         "first": "Carnell",
@@ -360,15 +378,6 @@
         "pun": "Ja'Marrvelous"
       },
       {
-        "id": "justinjefferson_min",
-        "first": "Justin",
-        "last": "Jefferson",
-        "team": "MIN",
-        "pos": "WR",
-        "pts": 26,
-        "pun": "Carry On, My Wayward Jefferson"
-      },
-      {
         "id": "matthewgolden_gb",
         "first": "Matthew",
         "last": "Golden",
@@ -376,6 +385,15 @@
         "pos": "WR",
         "pts": 25.6,
         "pun": "Golden Goose"
+      },
+      {
+        "id": "reggievirgil_ari",
+        "first": "Reggie",
+        "last": "Virgil",
+        "team": "ARI",
+        "pos": "WR",
+        "pts": 25.4,
+        "pun": "Virgil'd Up and Ready"
       },
       {
         "id": "keenanallen_ind",
@@ -396,13 +414,22 @@
         "pun": "Drake London Calling"
       },
       {
-        "id": "patbryant_den",
-        "first": "Pat",
-        "last": "Bryant",
-        "team": "DEN",
+        "id": "tetairoamcmillan_car",
+        "first": "Tetairoa",
+        "last": "McMillan",
+        "team": "CAR",
         "pos": "WR",
-        "pts": 22,
-        "pun": "Bryant-tastic Voyage"
+        "pts": 22.4,
+        "pun": "The Tet Offensive"
+      },
+      {
+        "id": "harrisonwallace_ari",
+        "first": "Harrison",
+        "last": "Wallace",
+        "team": "ARI",
+        "pos": "WR",
+        "pts": 21.4,
+        "pun": "Wallace of Fame"
       },
       {
         "id": "christianwatson_gb",
@@ -412,6 +439,15 @@
         "pos": "WR",
         "pts": 20.3,
         "pun": "Elementary, My Dear Watson"
+      },
+      {
+        "id": "khalilshakir_buf",
+        "first": "Khalil",
+        "last": "Shakir",
+        "team": "BUF",
+        "pos": "WR",
+        "pts": 20,
+        "pun": "Shake and Bake"
       },
       {
         "id": "kcconcepcionjr_cle",
@@ -450,13 +486,13 @@
         "pun": "Double Downs"
       },
       {
-        "id": "khalilshakir_buf",
-        "first": "Khalil",
-        "last": "Shakir",
-        "team": "BUF",
+        "id": "devontasmith_phi",
+        "first": "DeVonta",
+        "last": "Smith",
+        "team": "PHI",
         "pos": "WR",
-        "pts": 14.7,
-        "pun": "Shake and Bake"
+        "pts": 16,
+        "pun": "DeVonta's Inferno"
       },
       {
         "id": "darnellmooney_nyg",
@@ -466,6 +502,24 @@
         "pos": "WR",
         "pts": 13.6,
         "pun": "Mooney Toons"
+      },
+      {
+        "id": "demariodouglas_ne",
+        "first": "DeMario",
+        "last": "Douglas",
+        "team": "NE",
+        "pos": "WR",
+        "pts": 12.6,
+        "pun": "Super DeMario"
+      },
+      {
+        "id": "xavierhutchinson_hou",
+        "first": "Xavier",
+        "last": "Hutchinson",
+        "team": "HOU",
+        "pos": "WR",
+        "pts": 12.3,
+        "pun": "Starsky & Hutchinson"
       },
       {
         "id": "amonrastbrown_det",
@@ -493,60 +547,6 @@
         "pos": "WR",
         "pts": 11.9,
         "pun": "Livin' on a Restrepo"
-      },
-      {
-        "id": "zavionthomas_chi",
-        "first": "Zavion",
-        "last": "Thomas",
-        "team": "CHI",
-        "pos": "WR",
-        "pts": 11.9,
-        "pun": "Thomas The Tank Engine"
-      },
-      {
-        "id": "devontasmith_phi",
-        "first": "DeVonta",
-        "last": "Smith",
-        "team": "PHI",
-        "pos": "WR",
-        "pts": 10.9,
-        "pun": "DeVonta's Inferno"
-      },
-      {
-        "id": "isaacteslaa_det",
-        "first": "Isaac",
-        "last": "TeSlaa",
-        "team": "DET",
-        "pos": "WR",
-        "pts": 10.8,
-        "pun": "I Bought a TeSlaa"
-      },
-      {
-        "id": "emekaegbuka_tb",
-        "first": "Emeka",
-        "last": "Egbuka",
-        "team": "TB",
-        "pos": "WR",
-        "pts": 10.7,
-        "pun": "Read Egbuka"
-      },
-      {
-        "id": "jaylenwaddle_den",
-        "first": "Jaylen",
-        "last": "Waddle",
-        "team": "DEN",
-        "pos": "WR",
-        "pts": 10.4,
-        "pun": "A Waddle to Remember"
-      },
-      {
-        "id": "elicayomanor_ten",
-        "first": "Elic",
-        "last": "Ayomanor",
-        "team": "TEN",
-        "pos": "WR",
-        "pts": 10.4,
-        "pun": "Straight Outta Ayomanor"
       }
     ],
     "TE": [
@@ -569,6 +569,15 @@
         "pun": "Kittle Big Town"
       },
       {
+        "id": "daltonkincaid_buf",
+        "first": "Dalton",
+        "last": "Kincaid",
+        "team": "BUF",
+        "pos": "TE",
+        "pts": 14.1,
+        "pun": "Dalton Abbey"
+      },
+      {
         "id": "eliraridon_ne",
         "first": "Eli",
         "last": "Raridon",
@@ -583,8 +592,35 @@
         "last": "McBride",
         "team": "ARI",
         "pos": "TE",
-        "pts": 12.3,
+        "pts": 13.4,
         "pun": "50 Shades of Trey"
+      },
+      {
+        "id": "patfreiermuth_pit",
+        "first": "Pat",
+        "last": "Freiermuth",
+        "team": "PIT",
+        "pos": "TE",
+        "pts": 12.8,
+        "pun": "The Muth Is Luth"
+      },
+      {
+        "id": "darrenwaller_car",
+        "first": "Darren",
+        "last": "Waller",
+        "team": "CAR",
+        "pos": "TE",
+        "pts": 12.1,
+        "pun": "Waller'd Up and Ready"
+      },
+      {
+        "id": "hunterhenry_ne",
+        "first": "Hunter",
+        "last": "Henry",
+        "team": "NE",
+        "pos": "TE",
+        "pts": 11.3,
+        "pun": "Henry's Bulldozers"
       },
       {
         "id": "haroldfanninjr_cle",
@@ -605,6 +641,15 @@
         "pun": "Fant-A-Palooza"
       },
       {
+        "id": "tjhockenson_min",
+        "first": "T.J.",
+        "last": "Hockenson",
+        "team": "MIN",
+        "pos": "TE",
+        "pts": 10.8,
+        "pun": "Hockenson Loogies"
+      },
+      {
         "id": "lukefarrell_sf",
         "first": "Luke",
         "last": "Farrell",
@@ -612,54 +657,18 @@
         "pos": "TE",
         "pts": 9.8,
         "pun": "Farrell of Fame"
-      },
-      {
-        "id": "cadeotton_tb",
-        "first": "Cade",
-        "last": "Otton",
-        "team": "TB",
-        "pos": "TE",
-        "pts": 9.8,
-        "pun": "Livin' on a Otton"
-      },
-      {
-        "id": "hunterhenry_ne",
-        "first": "Hunter",
-        "last": "Henry",
-        "team": "NE",
-        "pos": "TE",
-        "pts": 9.5,
-        "pun": "Henry's Bulldozers"
-      },
-      {
-        "id": "davidnjoku_lac",
-        "first": "David",
-        "last": "Njoku",
-        "team": "LAC",
-        "pos": "TE",
-        "pts": 8.8,
-        "pun": "Am I A Njoku to You?"
-      },
-      {
-        "id": "maxklare_lar",
-        "first": "Max",
-        "last": "Klare",
-        "team": "LAR",
-        "pos": "TE",
-        "pts": 8.6,
-        "pun": "Klare's Fantasy Fortress"
-      },
-      {
-        "id": "kylepittssr_atl",
-        "first": "Kyle",
-        "last": "Pitts",
-        "team": "ATL",
-        "pos": "TE",
-        "pts": 7.4,
-        "pun": "Pitts & Giggles"
       }
     ],
     "K": [
+      {
+        "id": "chadryland_ari",
+        "first": "Chad",
+        "last": "Ryland",
+        "team": "ARI",
+        "pos": "K",
+        "pts": 16,
+        "pun": "Chad's Excellent Adventure"
+      },
       {
         "id": "camerondicker_lac",
         "first": "Cameron",
@@ -675,8 +684,17 @@
         "last": "Lutz",
         "team": "DEN",
         "pos": "K",
-        "pts": 11,
+        "pts": 14,
         "pun": "Whatchu Talkin Bout Will Lutz"
+      },
+      {
+        "id": "willreichard_min",
+        "first": "Will",
+        "last": "Reichard",
+        "team": "MIN",
+        "pos": "K",
+        "pts": 13,
+        "pun": "Reichard Happens"
       },
       {
         "id": "chasemclaughlin_tb",
@@ -724,31 +742,13 @@
         "pun": "Andre's Excellent Adventure"
       },
       {
-        "id": "eddypineiro_sf",
-        "first": "Eddy",
-        "last": "Pineiro",
-        "team": "SF",
+        "id": "jakeelliott_phi",
+        "first": "Jake",
+        "last": "Elliott",
+        "team": "PHI",
         "pos": "K",
         "pts": 8,
-        "pun": "Pineiro of Fame"
-      },
-      {
-        "id": "jakebates_det",
-        "first": "Jake",
-        "last": "Bates",
-        "team": "DET",
-        "pos": "K",
-        "pts": 7,
-        "pun": "All Bates, No Filler"
-      },
-      {
-        "id": "willreichard_min",
-        "first": "Will",
-        "last": "Reichard",
-        "team": "MIN",
-        "pos": "K",
-        "pts": 6,
-        "pun": "Reichard Happens"
+        "pun": "All Elliott, No Filler"
       }
     ]
   },
@@ -762,6 +762,15 @@
         "pos": "QB",
         "pts": 288.6,
         "pun": "Beg, Burrow, and Steal"
+      },
+      {
+        "id": "joshallen_buf",
+        "first": "Josh",
+        "last": "Allen",
+        "team": "BUF",
+        "pos": "QB",
+        "pts": 272.4,
+        "pun": "Quit Joshin' Around"
       },
       {
         "id": "dakprescott_dal",
@@ -782,13 +791,13 @@
         "pun": "Purdy Good Team"
       },
       {
-        "id": "joshallen_buf",
-        "first": "Josh",
-        "last": "Allen",
-        "team": "BUF",
+        "id": "cjstroud_hou",
+        "first": "C.J.",
+        "last": "Stroud",
+        "team": "HOU",
         "pos": "QB",
-        "pts": 258.8,
-        "pun": "Quit Joshin' Around"
+        "pts": 246.3,
+        "pun": "Loud and Stroud"
       },
       {
         "id": "jordanlove_gb",
@@ -800,13 +809,13 @@
         "pun": "Come and Get Your Love"
       },
       {
-        "id": "cjstroud_hou",
-        "first": "C.J.",
-        "last": "Stroud",
-        "team": "HOU",
+        "id": "kirkcousins_lv",
+        "first": "Kirk",
+        "last": "Cousins",
+        "team": "LV",
         "pos": "QB",
-        "pts": 233.5,
-        "pun": "Loud and Stroud"
+        "pts": 238,
+        "pun": "I Married my Cousins"
       },
       {
         "id": "patrickmahomesii_kc",
@@ -816,15 +825,6 @@
         "pos": "QB",
         "pts": 228.7,
         "pun": "Sherlock Mahomes"
-      },
-      {
-        "id": "kirkcousins_lv",
-        "first": "Kirk",
-        "last": "Cousins",
-        "team": "LV",
-        "pos": "QB",
-        "pts": 228,
-        "pun": "I Married my Cousins"
       },
       {
         "id": "jaredgoff_det",
@@ -850,7 +850,7 @@
         "last": "Young",
         "team": "CAR",
         "pos": "QB",
-        "pts": 198.7,
+        "pts": 218,
         "pun": "The Bryce Is Right"
       },
       {
@@ -888,7 +888,7 @@
         "last": "Hubbard",
         "team": "CAR",
         "pos": "RB",
-        "pts": 254.8,
+        "pts": 264,
         "pun": "Chubawamba"
       },
       {
@@ -919,6 +919,15 @@
         "pun": "One In a Williams"
       },
       {
+        "id": "jamescookiii_buf",
+        "first": "James",
+        "last": "Cook",
+        "team": "BUF",
+        "pos": "RB",
+        "pts": 221.1,
+        "pun": "James Cooked"
+      },
+      {
         "id": "kennethwalkeriii_kc",
         "first": "Kenneth",
         "last": "Walker",
@@ -926,15 +935,6 @@
         "pos": "RB",
         "pts": 215.4,
         "pun": "Walker in the Park"
-      },
-      {
-        "id": "jamescookiii_buf",
-        "first": "James",
-        "last": "Cook",
-        "team": "BUF",
-        "pos": "RB",
-        "pts": 208.7,
-        "pun": "James Cooked"
       },
       {
         "id": "jonathantaylor_ind",
@@ -996,7 +996,7 @@
         "last": "Stevenson",
         "team": "NE",
         "pos": "RB",
-        "pts": 163.2,
+        "pts": 172.8,
         "pun": "Rhamondre The Giant"
       },
       {
@@ -1005,7 +1005,7 @@
         "last": "Warren",
         "team": "PIT",
         "pos": "RB",
-        "pts": 160.4,
+        "pts": 170.9,
         "pun": "This is Your Final Warren"
       },
       {
@@ -1045,31 +1045,13 @@
         "pun": "Livin' on a Johnson"
       },
       {
-        "id": "braelonallen_nyj",
-        "first": "Braelon",
-        "last": "Allen",
-        "team": "NYJ",
+        "id": "aaronjonessr_min",
+        "first": "Aaron",
+        "last": "Jones",
+        "team": "MIN",
         "pos": "RB",
-        "pts": 128.4,
-        "pun": "I'm Allen Ears"
-      },
-      {
-        "id": "olliegordonii_mia",
-        "first": "Ollie",
-        "last": "Gordon",
-        "team": "MIA",
-        "pos": "RB",
-        "pts": 127.7,
-        "pun": "The Gordon Show"
-      },
-      {
-        "id": "quinshonjudkins_cle",
-        "first": "Quinshon",
-        "last": "Judkins",
-        "team": "CLE",
-        "pos": "RB",
-        "pts": 127.2,
-        "pun": "Quinshon & Chill"
+        "pts": 137.5,
+        "pun": "Keeping Up With the Jones"
       },
       {
         "id": "tylerallgeier_ari",
@@ -1077,8 +1059,26 @@
         "last": "Allgeier",
         "team": "ARI",
         "pos": "RB",
-        "pts": 125,
+        "pts": 132.8,
         "pun": "Allgeier-tastic Voyage"
+      },
+      {
+        "id": "jonahcoleman_den",
+        "first": "Jonah",
+        "last": "Coleman",
+        "team": "DEN",
+        "pos": "RB",
+        "pts": 129.3,
+        "pun": "In Coleman We Trust"
+      },
+      {
+        "id": "braelonallen_nyj",
+        "first": "Braelon",
+        "last": "Allen",
+        "team": "NYJ",
+        "pos": "RB",
+        "pts": 128.4,
+        "pun": "I'm Allen Ears"
       }
     ],
     "WR": [
@@ -1146,6 +1146,15 @@
         "pun": "Olave Oil"
       },
       {
+        "id": "tetairoamcmillan_car",
+        "first": "Tetairoa",
+        "last": "McMillan",
+        "team": "CAR",
+        "pos": "WR",
+        "pts": 186.2,
+        "pun": "The Tet Offensive"
+      },
+      {
         "id": "teehiggins_cin",
         "first": "Tee",
         "last": "Higgins",
@@ -1162,6 +1171,15 @@
         "pos": "WR",
         "pts": 183.3,
         "pun": "Slim Pickens"
+      },
+      {
+        "id": "justinjefferson_min",
+        "first": "Justin",
+        "last": "Jefferson",
+        "team": "MIN",
+        "pos": "WR",
+        "pts": 181.6,
+        "pun": "Carry On, My Wayward Jefferson"
       },
       {
         "id": "drakelondon_atl",
@@ -1200,24 +1218,6 @@
         "pun": "Love thy Nabers"
       },
       {
-        "id": "justinjefferson_min",
-        "first": "Justin",
-        "last": "Jefferson",
-        "team": "MIN",
-        "pos": "WR",
-        "pts": 166.7,
-        "pun": "Carry On, My Wayward Jefferson"
-      },
-      {
-        "id": "tetairoamcmillan_car",
-        "first": "Tetairoa",
-        "last": "McMillan",
-        "team": "CAR",
-        "pos": "WR",
-        "pts": 166.5,
-        "pun": "The Tet Offensive"
-      },
-      {
         "id": "parkerwashington_jac",
         "first": "Parker",
         "last": "Washington",
@@ -1245,6 +1245,15 @@
         "pun": "All Throws Lead to Rome"
       },
       {
+        "id": "nicocollins_hou",
+        "first": "Nico",
+        "last": "Collins",
+        "team": "HOU",
+        "pos": "WR",
+        "pts": 151.5,
+        "pun": "Nico Suave"
+      },
+      {
         "id": "jamesonwilliams_det",
         "first": "Jameson",
         "last": "Williams",
@@ -1261,15 +1270,6 @@
         "pos": "WR",
         "pts": 147.6,
         "pun": "WILSON!🏐"
-      },
-      {
-        "id": "nicocollins_hou",
-        "first": "Nico",
-        "last": "Collins",
-        "team": "HOU",
-        "pos": "WR",
-        "pts": 147,
-        "pun": "Nico Suave"
       },
       {
         "id": "carnelltate_ten",
@@ -1295,7 +1295,7 @@
         "last": "Smith",
         "team": "PHI",
         "pos": "WR",
-        "pts": 132,
+        "pts": 137.1,
         "pun": "DeVonta's Inferno"
       }
     ],
@@ -1306,7 +1306,7 @@
         "last": "McBride",
         "team": "ARI",
         "pos": "TE",
-        "pts": 217.3,
+        "pts": 218.4,
         "pun": "50 Shades of Trey"
       },
       {
@@ -1355,6 +1355,15 @@
         "pun": "Fannin Fodder"
       },
       {
+        "id": "tjhockenson_min",
+        "first": "T.J.",
+        "last": "Hockenson",
+        "team": "MIN",
+        "pos": "TE",
+        "pts": 126.4,
+        "pun": "Hockenson Loogies"
+      },
+      {
         "id": "samlaporta_det",
         "first": "Sam",
         "last": "LaPorta",
@@ -1364,13 +1373,22 @@
         "pun": "Sam LaPorta Potty"
       },
       {
-        "id": "tjhockenson_min",
-        "first": "T.J.",
-        "last": "Hockenson",
-        "team": "MIN",
+        "id": "patfreiermuth_pit",
+        "first": "Pat",
+        "last": "Freiermuth",
+        "team": "PIT",
         "pos": "TE",
-        "pts": 121.2,
-        "pun": "Hockenson Loogies"
+        "pts": 113.4,
+        "pun": "The Muth Is Luth"
+      },
+      {
+        "id": "daltonkincaid_buf",
+        "first": "Dalton",
+        "last": "Kincaid",
+        "team": "BUF",
+        "pos": "TE",
+        "pts": 110.1,
+        "pun": "Dalton Abbey"
       },
       {
         "id": "michaelmayer_lv",
@@ -1387,29 +1405,20 @@
         "last": "Henry",
         "team": "NE",
         "pos": "TE",
-        "pts": 102.6,
+        "pts": 104.4,
         "pun": "Henry's Bulldozers"
-      },
-      {
-        "id": "tylerwarren_ind",
-        "first": "Tyler",
-        "last": "Warren",
-        "team": "IND",
-        "pos": "TE",
-        "pts": 102,
-        "pun": "This is Your Final Warren"
-      },
-      {
-        "id": "patfreiermuth_pit",
-        "first": "Pat",
-        "last": "Freiermuth",
-        "team": "PIT",
-        "pos": "TE",
-        "pts": 100.6,
-        "pun": "The Muth Is Luth"
       }
     ],
     "K": [
+      {
+        "id": "tylerbass_buf",
+        "first": "Tyler",
+        "last": "Bass",
+        "team": "BUF",
+        "pos": "K",
+        "pts": 131,
+        "pun": "Bass-A-Palooza"
+      },
       {
         "id": "camlittle_jac",
         "first": "Cam",
@@ -1429,21 +1438,12 @@
         "pun": "Straight Outta Shrader"
       },
       {
-        "id": "tylerbass_buf",
-        "first": "Tyler",
-        "last": "Bass",
-        "team": "BUF",
-        "pos": "K",
-        "pts": 125,
-        "pun": "Bass-A-Palooza"
-      },
-      {
         "id": "kaimifairbairn_hou",
         "first": "Ka'imi",
         "last": "Fairbairn",
         "team": "HOU",
         "pos": "K",
-        "pts": 122,
+        "pts": 125,
         "pun": "Fairbairn-A-Palooza"
       },
       {
@@ -1456,6 +1456,15 @@
         "pun": "Livin' on a Sanders"
       },
       {
+        "id": "willreichard_min",
+        "first": "Will",
+        "last": "Reichard",
+        "team": "MIN",
+        "pos": "K",
+        "pts": 121,
+        "pun": "Reichard Happens"
+      },
+      {
         "id": "mattgay_lv",
         "first": "Matt",
         "last": "Gay",
@@ -1463,15 +1472,6 @@
         "pos": "K",
         "pts": 115,
         "pun": "Matt's Excellent Adventure"
-      },
-      {
-        "id": "willreichard_min",
-        "first": "Will",
-        "last": "Reichard",
-        "team": "MIN",
-        "pos": "K",
-        "pts": 114,
-        "pun": "Reichard Happens"
       },
       {
         "id": "chasemclaughlin_tb",
@@ -1483,22 +1483,22 @@
         "pun": "Livin' on a McLaughlin"
       },
       {
-        "id": "brandonaubrey_dal",
-        "first": "Brandon",
-        "last": "Aubrey",
-        "team": "DAL",
+        "id": "chadryland_ari",
+        "first": "Chad",
+        "last": "Ryland",
+        "team": "ARI",
         "pos": "K",
-        "pts": 108,
-        "pun": "Aubrey'd Up and Ready"
+        "pts": 112,
+        "pun": "Chad's Excellent Adventure"
       },
       {
-        "id": "jakebates_det",
-        "first": "Jake",
-        "last": "Bates",
-        "team": "DET",
+        "id": "chrisboswell_pit",
+        "first": "Chris",
+        "last": "Boswell",
+        "team": "PIT",
         "pos": "K",
-        "pts": 108,
-        "pun": "All Bates, No Filler"
+        "pts": 109,
+        "pun": "Chris & Chill"
       }
     ]
   }
