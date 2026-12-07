@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:07:59.847Z",
+  "generatedAt": "2026-12-07T22:40:54.253Z",
   "season": "20262027",
   "seasonTotals": {
     "C": [
@@ -451,6 +451,15 @@
         "pun": "The Outlaw Josi Wales"
       },
       {
+        "id": "calemakar_col",
+        "first": "Cale",
+        "last": "Makar",
+        "team": "COL",
+        "pos": "D",
+        "pts": 30,
+        "pun": "Makar Attacks"
+      },
+      {
         "id": "adamfox_nyr",
         "first": "Adam",
         "last": "Fox",
@@ -458,15 +467,6 @@
         "pos": "D",
         "pts": 30,
         "pun": "Fox in the Box"
-      },
-      {
-        "id": "calemakar_col",
-        "first": "Cale",
-        "last": "Makar",
-        "team": "COL",
-        "pos": "D",
-        "pts": 29,
-        "pun": "Makar Attacks"
       },
       {
         "id": "sethjones_fla",
@@ -660,15 +660,6 @@
         "pun": "Vasi and Desist"
       },
       {
-        "id": "joelhofer_stl",
-        "first": "Joel",
-        "last": "Hofer",
-        "team": "STL",
-        "pos": "G",
-        "pts": 12,
-        "pun": "Hofer's Fantasy Fortress"
-      },
-      {
         "id": "ilyasorokin_nyi",
         "first": "Ilya",
         "last": "Sorokin",
@@ -676,6 +667,15 @@
         "pos": "G",
         "pts": 12,
         "pun": "Aaron Sorokin"
+      },
+      {
+        "id": "joelhofer_stl",
+        "first": "Joel",
+        "last": "Hofer",
+        "team": "STL",
+        "pos": "G",
+        "pts": 12,
+        "pun": "Hofer's Fantasy Fortress"
       },
       {
         "id": "jeremyswayman_bos",
@@ -690,10 +690,357 @@
   },
   "weekStart": "2026-12-07",
   "thisWeek": {
-    "C": [],
-    "LW": [],
-    "RW": [],
-    "D": [],
-    "G": []
+    "C": [
+      {
+        "id": "nazemkadri_cgy",
+        "first": "Nazem",
+        "last": "Kadri",
+        "team": "COL",
+        "pos": "C",
+        "pts": 1,
+        "pun": "Kadri Ishmael"
+      },
+      {
+        "id": "nicolasroy_tor",
+        "first": "Nicolas",
+        "last": "Roy",
+        "team": "COL",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Roy's Fantasy Fortress"
+      },
+      {
+        "id": "brocknelson_col",
+        "first": "Brock",
+        "last": "Nelson",
+        "team": "COL",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Nelson's Fantasy Fortress"
+      },
+      {
+        "id": "parkerkelly_col",
+        "first": "Parker",
+        "last": "Kelly",
+        "team": "COL",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Kelly's Fantasy Fortress"
+      },
+      {
+        "id": "martinnecas_col",
+        "first": "Martin",
+        "last": "Necas",
+        "team": "COL",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Mon Moth-Martin Necas"
+      },
+      {
+        "id": "braydenschenn_stl",
+        "first": "Brayden",
+        "last": "Schenn",
+        "team": "NYI",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Schenn's Fantasy Fortress"
+      },
+      {
+        "id": "mathewbarzal_nyi",
+        "first": "Mathew",
+        "last": "Barzal",
+        "team": "NYI",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Barzal's Fantasy Fortress"
+      },
+      {
+        "id": "bohorvat_nyi",
+        "first": "Bo",
+        "last": "Horvat",
+        "team": "NYI",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Horvat's Fantasy Fortress"
+      },
+      {
+        "id": "jeangabrielpageau_nyi",
+        "first": "Jean-Gabriel",
+        "last": "Pageau",
+        "team": "NYI",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Pageau's Fantasy Fortress"
+      },
+      {
+        "id": "caseycizikas_nyi",
+        "first": "Casey",
+        "last": "Cizikas",
+        "team": "NYI",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Cizikas's Fantasy Fortress"
+      },
+      {
+        "id": "calumritchie_nyi",
+        "first": "Calum",
+        "last": "Ritchie",
+        "team": "NYI",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Ritchie's Fantasy Fortress"
+      }
+    ],
+    "LW": [
+      {
+        "id": "taylormakar_col",
+        "first": "Taylor",
+        "last": "Makar",
+        "team": "COL",
+        "pos": "LW",
+        "pts": 1,
+        "pun": "In Makar We Trust"
+      },
+      {
+        "id": "gabriellandeskog_col",
+        "first": "Gabriel",
+        "last": "Landeskog",
+        "team": "COL",
+        "pos": "LW",
+        "pts": 1,
+        "pun": "One If By Landeskog"
+      },
+      {
+        "id": "adambeckman_col",
+        "first": "Adam",
+        "last": "Beckman",
+        "team": "COL",
+        "pos": "LW",
+        "pts": 0,
+        "pun": "Adam Beckman and the Fantasy Machine"
+      },
+      {
+        "id": "artturilehkonen_col",
+        "first": "Artturi",
+        "last": "Lehkonen",
+        "team": "COL",
+        "pos": "LW",
+        "pts": 0,
+        "pun": "Art For Artturi’s Sake"
+      },
+      {
+        "id": "jadenschwartz_sea",
+        "first": "Jaden",
+        "last": "Schwartz",
+        "team": "COL",
+        "pos": "LW",
+        "pts": 0,
+        "pun": "Schwartz's Fantasy Fortress"
+      },
+      {
+        "id": "emilheineman_nyi",
+        "first": "Emil",
+        "last": "Heineman",
+        "team": "NYI",
+        "pos": "LW",
+        "pts": 0,
+        "pun": "Heineman's Fantasy Fortress"
+      },
+      {
+        "id": "matiasmaccelli_tor",
+        "first": "Matias",
+        "last": "Maccelli",
+        "team": "NYI",
+        "pos": "LW",
+        "pts": 0,
+        "pun": "Rice VerMaccelli"
+      },
+      {
+        "id": "ondrejpalat_njd",
+        "first": "Ondrej",
+        "last": "Palat",
+        "team": "NYI",
+        "pos": "LW",
+        "pts": 0,
+        "pun": "Ondrej Palat-es"
+      }
+    ],
+    "RW": [
+      {
+        "id": "mitchellchaffee_nyi",
+        "first": "Mitchell",
+        "last": "Chaffee",
+        "team": "NYI",
+        "pos": "RW",
+        "pts": 1,
+        "pun": "In Chaffee We Trust"
+      },
+      {
+        "id": "tjhughes_col",
+        "first": "T.J.",
+        "last": "Hughes",
+        "team": "COL",
+        "pos": "RW",
+        "pts": 0,
+        "pun": "T.J. Vibes Only"
+      },
+      {
+        "id": "loganoconnor_col",
+        "first": "Logan",
+        "last": "O'Connor",
+        "team": "COL",
+        "pos": "RW",
+        "pts": 0,
+        "pun": "O'Connor's Fantasy Fortress"
+      },
+      {
+        "id": "victoreklund_nyi",
+        "first": "Victor",
+        "last": "Eklund",
+        "team": "NYI",
+        "pos": "RW",
+        "pts": 0,
+        "pun": "Eklund's Fantasy Fortress"
+      },
+      {
+        "id": "simonholmstrom_nyi",
+        "first": "Simon",
+        "last": "Holmstrom",
+        "team": "NYI",
+        "pos": "RW",
+        "pts": 0,
+        "pun": "Holmstrom's Fantasy Fortress"
+      }
+    ],
+    "D": [
+      {
+        "id": "adampelech_nyi",
+        "first": "Adam",
+        "last": "Pelech",
+        "team": "NYI",
+        "pos": "D",
+        "pts": 1,
+        "pun": "Adam Pelech-an Brief"
+      },
+      {
+        "id": "tonydeangelo_nyi",
+        "first": "Tony",
+        "last": "DeAngelo",
+        "team": "NYI",
+        "pos": "D",
+        "pts": 1,
+        "pun": "Tony Beverly DeAngelo"
+      },
+      {
+        "id": "mikereilly_car",
+        "first": "Mike",
+        "last": "Reilly",
+        "team": "COL",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Reilly's Fantasy Fortress"
+      },
+      {
+        "id": "devontoews_col",
+        "first": "Devon",
+        "last": "Toews",
+        "team": "COL",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Toews Me Bro"
+      },
+      {
+        "id": "brettkulak_edm",
+        "first": "Brett",
+        "last": "Kulak",
+        "team": "COL",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Kulak's Fantasy Fortress"
+      },
+      {
+        "id": "sammalinski_col",
+        "first": "Sam",
+        "last": "Malinski",
+        "team": "COL",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Malinski's Fantasy Fortress"
+      },
+      {
+        "id": "brentburns_col",
+        "first": "Brent",
+        "last": "Burns",
+        "team": "COL",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Burns's Fantasy Fortress"
+      },
+      {
+        "id": "matthewkessel_stl",
+        "first": "Matthew",
+        "last": "Kessel",
+        "team": "NYI",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Matthew Kessel Run"
+      },
+      {
+        "id": "scottmayfield_nyi",
+        "first": "Scott",
+        "last": "Mayfield",
+        "team": "NYI",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Mayfield's Fantasy Fortress"
+      },
+      {
+        "id": "matthewschaefer_nyi",
+        "first": "Matthew",
+        "last": "Schaefer",
+        "team": "NYI",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Schaefer's Fantasy Fortress"
+      },
+      {
+        "id": "benhutton_vgk",
+        "first": "Ben",
+        "last": "Hutton",
+        "team": "NYI",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Hutton's Fantasy Fortress"
+      }
+    ],
+    "G": [
+      {
+        "id": "scottwedgewood_col",
+        "first": "Scott",
+        "last": "Wedgewood",
+        "team": "COL",
+        "pos": "G",
+        "pts": 0,
+        "pun": "Wedgewood's Fantasy Fortress"
+      },
+      {
+        "id": "ilyasorokin_nyi",
+        "first": "Ilya",
+        "last": "Sorokin",
+        "team": "NYI",
+        "pos": "G",
+        "pts": 0,
+        "pun": "Aaron Sorokin"
+      },
+      {
+        "id": "semyonvarlamov_nyi",
+        "first": "Semyon",
+        "last": "Varlamov",
+        "team": "NYI",
+        "pos": "G",
+        "pts": 0,
+        "pun": "Varlamov's Fantasy Fortress"
+      }
+    ]
   }
 }
