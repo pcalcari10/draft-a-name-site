@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:14:16.196Z",
+  "generatedAt": "2026-12-08T09:47:06.684Z",
   "season": "2026",
   "week": 13,
   "thisWeek": {
@@ -114,6 +114,15 @@
       }
     ],
     "RB": [
+      {
+        "id": "zachcharbonnet_sea",
+        "first": "Zach",
+        "last": "Charbonnet",
+        "team": "SEA",
+        "pos": "RB",
+        "pts": 26.5,
+        "pun": "Glass of Charbonnet"
+      },
       {
         "id": "christianmccaffrey_sf",
         "first": "Christian",
@@ -295,6 +304,15 @@
         "pun": "Young, Free, and Singletary"
       },
       {
+        "id": "emanuelwilson_sea",
+        "first": "Emanuel",
+        "last": "Wilson",
+        "team": "SEA",
+        "pos": "RB",
+        "pts": 11.2,
+        "pun": "WILSON!🏐"
+      },
+      {
         "id": "joshjacobs_gb",
         "first": "Josh",
         "last": "Jacobs",
@@ -311,24 +329,6 @@
         "pos": "RB",
         "pts": 10.6,
         "pun": "Do Not Under-Estime my Power"
-      },
-      {
-        "id": "quinshonjudkins_cle",
-        "first": "Quinshon",
-        "last": "Judkins",
-        "team": "CLE",
-        "pos": "RB",
-        "pts": 10.4,
-        "pun": "Quinshon & Chill"
-      },
-      {
-        "id": "chasebrown_cin",
-        "first": "Chase",
-        "last": "Brown",
-        "team": "CIN",
-        "pos": "RB",
-        "pts": 10.3,
-        "pun": "High-Speed Chase"
       }
     ],
     "WR": [
@@ -430,6 +430,15 @@
         "pos": "WR",
         "pts": 21.4,
         "pun": "Wallace of Fame"
+      },
+      {
+        "id": "ceedeelamb_dal",
+        "first": "CeeDee",
+        "last": "Lamb",
+        "team": "DAL",
+        "pos": "WR",
+        "pts": 20.9,
+        "pun": "Silence of the Lambs"
       },
       {
         "id": "christianwatson_gb",
@@ -538,15 +547,6 @@
         "pos": "WR",
         "pts": 12,
         "pun": "Devaughn Vibes Only"
-      },
-      {
-        "id": "xavierrestrepo_ten",
-        "first": "Xavier",
-        "last": "Restrepo",
-        "team": "TEN",
-        "pos": "WR",
-        "pts": 11.9,
-        "pun": "Livin' on a Restrepo"
       }
     ],
     "TE": [
@@ -558,6 +558,15 @@
         "pos": "TE",
         "pts": 18.7,
         "pun": "Isaiah & Chill"
+      },
+      {
+        "id": "ajbarner_sea",
+        "first": "AJ",
+        "last": "Barner",
+        "team": "SEA",
+        "pos": "TE",
+        "pts": 16.6,
+        "pun": "Barner'd Up and Ready"
       },
       {
         "id": "georgekittle_sf",
@@ -648,15 +657,6 @@
         "pos": "TE",
         "pts": 10.8,
         "pun": "Hockenson Loogies"
-      },
-      {
-        "id": "lukefarrell_sf",
-        "first": "Luke",
-        "last": "Farrell",
-        "team": "SF",
-        "pos": "TE",
-        "pts": 9.8,
-        "pun": "Farrell of Fame"
       }
     ],
     "K": [
@@ -695,6 +695,15 @@
         "pos": "K",
         "pts": 13,
         "pun": "Reichard Happens"
+      },
+      {
+        "id": "jasonmyers_sea",
+        "first": "Jason",
+        "last": "Myers",
+        "team": "SEA",
+        "pos": "K",
+        "pts": 12,
+        "pun": "All Myers, No Filler"
       },
       {
         "id": "chasemclaughlin_tb",
@@ -740,15 +749,6 @@
         "pos": "K",
         "pts": 9,
         "pun": "Andre's Excellent Adventure"
-      },
-      {
-        "id": "jakeelliott_phi",
-        "first": "Jake",
-        "last": "Elliott",
-        "team": "PHI",
-        "pos": "K",
-        "pts": 8,
-        "pun": "All Elliott, No Filler"
       }
     ]
   },
@@ -764,6 +764,15 @@
         "pun": "Beg, Burrow, and Steal"
       },
       {
+        "id": "dakprescott_dal",
+        "first": "Dak",
+        "last": "Prescott",
+        "team": "DAL",
+        "pos": "QB",
+        "pts": 280.1,
+        "pun": "The Boys Are Dak In Town"
+      },
+      {
         "id": "joshallen_buf",
         "first": "Josh",
         "last": "Allen",
@@ -771,15 +780,6 @@
         "pos": "QB",
         "pts": 272.4,
         "pun": "Quit Joshin' Around"
-      },
-      {
-        "id": "dakprescott_dal",
-        "first": "Dak",
-        "last": "Prescott",
-        "team": "DAL",
-        "pos": "QB",
-        "pts": 270.3,
-        "pun": "The Boys Are Dak In Town"
       },
       {
         "id": "brockpurdy_sf",
@@ -901,6 +901,15 @@
         "pun": "To Infinity and Bijan"
       },
       {
+        "id": "javontewilliams_dal",
+        "first": "Javonte",
+        "last": "Williams",
+        "team": "DAL",
+        "pos": "RB",
+        "pts": 232.3,
+        "pun": "One In a Williams"
+      },
+      {
         "id": "buckyirving_tb",
         "first": "Bucky",
         "last": "Irving",
@@ -908,15 +917,6 @@
         "pos": "RB",
         "pts": 228.6,
         "pun": "Bucky Beaver Dam"
-      },
-      {
-        "id": "javontewilliams_dal",
-        "first": "Javonte",
-        "last": "Williams",
-        "team": "DAL",
-        "pos": "RB",
-        "pts": 224.7,
-        "pun": "One In a Williams"
       },
       {
         "id": "jamescookiii_buf",
@@ -1088,7 +1088,7 @@
         "last": "Smith-Njigba",
         "team": "SEA",
         "pos": "WR",
-        "pts": 290,
+        "pts": 295.2,
         "pun": "I'm Sorry Ms. Jaxon"
       },
       {
@@ -1097,7 +1097,7 @@
         "last": "Lamb",
         "team": "DAL",
         "pos": "WR",
-        "pts": 272.6,
+        "pts": 293.5,
         "pun": "Silence of the Lambs"
       },
       {
@@ -1137,6 +1137,15 @@
         "pun": "Golden Goose"
       },
       {
+        "id": "georgepickens_dal",
+        "first": "George",
+        "last": "Pickens",
+        "team": "DAL",
+        "pos": "WR",
+        "pts": 188.6,
+        "pun": "Slim Pickens"
+      },
+      {
         "id": "chrisolave_no",
         "first": "Chris",
         "last": "Olave",
@@ -1162,15 +1171,6 @@
         "pos": "WR",
         "pts": 183.7,
         "pun": "Tee Time"
-      },
-      {
-        "id": "georgepickens_dal",
-        "first": "George",
-        "last": "Pickens",
-        "team": "DAL",
-        "pos": "WR",
-        "pts": 183.3,
-        "pun": "Slim Pickens"
       },
       {
         "id": "justinjefferson_min",
