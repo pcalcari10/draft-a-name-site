@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:14:29.562Z",
+  "generatedAt": "2026-12-13T00:59:16.774Z",
   "season": "2026",
   "isLastSeason": false,
   "fantasyLeaders": {
@@ -1465,6 +1465,16 @@
         "pts": 61.4
       },
       {
+        "id": "braydenburries_mil",
+        "first": "Brayden",
+        "last": "Burries",
+        "team": "MIL",
+        "pos": "PG",
+        "pun": "All Burries, No Filler",
+        "gp": 2,
+        "pts": 58.8
+      },
+      {
         "id": "keyontegeorge_uta",
         "first": "Keyonte",
         "last": "George",
@@ -1483,6 +1493,16 @@
         "pun": "Ice Trae",
         "gp": 1,
         "pts": 54
+      },
+      {
+        "id": "javonsmall_mem",
+        "first": "Javon",
+        "last": "Small",
+        "team": "MEM",
+        "pos": "PG",
+        "pun": "Small-tastic Voyage",
+        "gp": 2,
+        "pts": 51.6
       },
       {
         "id": "dariusacuff_sac",
@@ -1533,29 +1553,39 @@
         "pun": "Shai It Ain't So",
         "gp": 1,
         "pts": 40.8
-      },
-      {
-        "id": "jamalshead_tor",
-        "first": "Jamal",
-        "last": "Shead",
-        "team": "TOR",
-        "pos": "PG",
-        "pun": "Shead-A-Palooza",
-        "gp": 2,
-        "pts": 39
-      },
-      {
-        "id": "jeremiahfears_nop",
-        "first": "Jeremiah",
-        "last": "Fears",
-        "team": "NOP",
-        "pos": "PG",
-        "pun": "Fears of Fame",
-        "gp": 2,
-        "pts": 38.7
       }
     ],
     "SG": [
+      {
+        "id": "cedriccoward_mem",
+        "first": "Cedric",
+        "last": "Coward",
+        "team": "MEM",
+        "pos": "SG",
+        "pun": "Cedric Coward and the Fantasy Machine",
+        "gp": 2,
+        "pts": 87.3
+      },
+      {
+        "id": "camspencer_mem",
+        "first": "Cam",
+        "last": "Spencer",
+        "team": "MEM",
+        "pos": "SG",
+        "pun": "In Spencer We Trust",
+        "gp": 2,
+        "pts": 79.8
+      },
+      {
+        "id": "tylerherro_mil",
+        "first": "Tyler",
+        "last": "Herro",
+        "team": "MIL",
+        "pos": "SG",
+        "pun": "Herro Ball",
+        "gp": 2,
+        "pts": 67.7
+      },
       {
         "id": "stephoncastle_sas",
         "first": "Stephon",
@@ -1627,16 +1657,6 @@
         "pts": 49.7
       },
       {
-        "id": "tylerherro_mil",
-        "first": "Tyler",
-        "last": "Herro",
-        "team": "MIL",
-        "pos": "SG",
-        "pun": "Herro Ball",
-        "gp": 1,
-        "pts": 41.5
-      },
-      {
         "id": "ausarthompson_det",
         "first": "Ausar",
         "last": "Thompson",
@@ -1645,16 +1665,6 @@
         "pun": "Ausar-vivors",
         "gp": 1,
         "pts": 39.7
-      },
-      {
-        "id": "cedriccoward_mem",
-        "first": "Cedric",
-        "last": "Coward",
-        "team": "MEM",
-        "pos": "SG",
-        "pun": "Cedric Coward and the Fantasy Machine",
-        "gp": 1,
-        "pts": 36.6
       },
       {
         "id": "ayodosunmu_min",
@@ -1693,16 +1703,6 @@
         "team": "ATL",
         "pos": "SG",
         "pun": "Quarter, Dime And Nickeil Alexander-Walker",
-        "gp": 1,
-        "pts": 35.2
-      },
-      {
-        "id": "camspencer_mem",
-        "first": "Cam",
-        "last": "Spencer",
-        "team": "MEM",
-        "pos": "SG",
-        "pun": "In Spencer We Trust",
         "gp": 1,
         "pts": 35.2
       }
@@ -1911,6 +1911,16 @@
         "pts": 74.6
       },
       {
+        "id": "jaimejaquez_mil",
+        "first": "Jaime",
+        "last": "Jaquez",
+        "team": "MIL",
+        "pos": "PF",
+        "pun": "Jaime Vibes Only",
+        "gp": 2,
+        "pts": 66.4
+      },
+      {
         "id": "pascalsiakam_ind",
         "first": "Pascal",
         "last": "Siakam",
@@ -1971,14 +1981,24 @@
         "pts": 42.7
       },
       {
-        "id": "jaimejaquez_mil",
-        "first": "Jaime",
-        "last": "Jaquez",
+        "id": "petenance_mil",
+        "first": "Pete",
+        "last": "Nance",
         "team": "MIL",
         "pos": "PF",
-        "pun": "Jaime Vibes Only",
-        "gp": 1,
-        "pts": 37.9
+        "pun": "Nance Happens",
+        "gp": 2,
+        "pts": 41.2
+      },
+      {
+        "id": "nateament_mil",
+        "first": "Nate",
+        "last": "Ament",
+        "team": "MIL",
+        "pos": "PF",
+        "pun": "Livin' on a Ament",
+        "gp": 2,
+        "pts": 38.8
       },
       {
         "id": "keeganmurray_sac",
@@ -1989,26 +2009,6 @@
         "pun": "Murray Up Already",
         "gp": 1,
         "pts": 34.8
-      },
-      {
-        "id": "deandrehunter_sac",
-        "first": "De'Andre",
-        "last": "Hunter",
-        "team": "SAC",
-        "pos": "PF",
-        "pun": "De’Andre Hunter Gatherer",
-        "gp": 1,
-        "pts": 33.3
-      },
-      {
-        "id": "ajdybantsa_was",
-        "first": "AJ",
-        "last": "Dybantsa",
-        "team": "WAS",
-        "pos": "PF",
-        "pun": "Dybantsa'd Up and Ready",
-        "gp": 1,
-        "pts": 33
       }
     ],
     "C": [
@@ -2093,6 +2093,26 @@
         "pts": 55.5
       },
       {
+        "id": "kelelware_mil",
+        "first": "Kel'el",
+        "last": "Ware",
+        "team": "MIL",
+        "pos": "C",
+        "pun": "Ware of Fame",
+        "gp": 2,
+        "pts": 54.3
+      },
+      {
+        "id": "zachedey_mem",
+        "first": "Zach",
+        "last": "Edey",
+        "team": "MEM",
+        "pos": "C",
+        "pun": "Edey-A-Palooza",
+        "gp": 2,
+        "pts": 53.3
+      },
+      {
         "id": "anthonydavis_was",
         "first": "Anthony",
         "last": "Davis",
@@ -2141,26 +2161,6 @@
         "pun": "Queen Happens",
         "gp": 2,
         "pts": 44.3
-      },
-      {
-        "id": "mitchellrobinson_bos",
-        "first": "Mitchell",
-        "last": "Robinson",
-        "team": "BOS",
-        "pos": "C",
-        "pun": "Here's to You, Mitchell Robinson",
-        "gp": 2,
-        "pts": 42.2
-      },
-      {
-        "id": "jalensmith_chi",
-        "first": "Jalen",
-        "last": "Smith",
-        "team": "CHI",
-        "pos": "C",
-        "pun": "Jalen's Excellent Adventure",
-        "gp": 2,
-        "pts": 39.8
       }
     ]
   },
@@ -2393,20 +2393,6 @@
         "bpg": 0
       },
       {
-        "id": "tylerherro_mil",
-        "first": "Tyler",
-        "last": "Herro",
-        "team": "MIL",
-        "pos": "SG",
-        "pun": "Herro Ball",
-        "gp": 1,
-        "ppg": 25,
-        "apg": 7,
-        "rpg": 5,
-        "spg": 0,
-        "bpg": 0
-      },
-      {
         "id": "cooperflagg_dal",
         "first": "Cooper",
         "last": "Flagg",
@@ -2418,6 +2404,34 @@
         "apg": 10,
         "rpg": 8,
         "spg": 3,
+        "bpg": 0
+      },
+      {
+        "id": "cedriccoward_mem",
+        "first": "Cedric",
+        "last": "Coward",
+        "team": "MEM",
+        "pos": "SG",
+        "pun": "Cedric Coward and the Fantasy Machine",
+        "gp": 2,
+        "ppg": 21,
+        "apg": 5.5,
+        "rpg": 9.5,
+        "spg": 0.5,
+        "bpg": 1
+      },
+      {
+        "id": "tylerherro_mil",
+        "first": "Tyler",
+        "last": "Herro",
+        "team": "MIL",
+        "pos": "SG",
+        "pun": "Herro Ball",
+        "gp": 2,
+        "ppg": 21,
+        "apg": 5.5,
+        "rpg": 3,
+        "spg": 0.5,
         "bpg": 0
       },
       {
@@ -2447,6 +2461,20 @@
         "rpg": 6,
         "spg": 0,
         "bpg": 1
+      },
+      {
+        "id": "camspencer_mem",
+        "first": "Cam",
+        "last": "Spencer",
+        "team": "MEM",
+        "pos": "SG",
+        "pun": "In Spencer We Trust",
+        "gp": 2,
+        "ppg": 20,
+        "apg": 7,
+        "rpg": 4.5,
+        "spg": 2,
+        "bpg": 0
       },
       {
         "id": "donovanmitchell_cle",
@@ -2547,20 +2575,6 @@
         "bpg": 0.5
       },
       {
-        "id": "cedriccoward_mem",
-        "first": "Cedric",
-        "last": "Coward",
-        "team": "MEM",
-        "pos": "SG",
-        "pun": "Cedric Coward and the Fantasy Machine",
-        "gp": 1,
-        "ppg": 17,
-        "apg": 4,
-        "rpg": 8,
-        "spg": 1,
-        "bpg": 1
-      },
-      {
         "id": "collinsexton_lal",
         "first": "Collin",
         "last": "Sexton",
@@ -2572,20 +2586,6 @@
         "apg": 2,
         "rpg": 3,
         "spg": 0,
-        "bpg": 0
-      },
-      {
-        "id": "jalengreen_phx",
-        "first": "Jalen",
-        "last": "Green",
-        "team": "PHX",
-        "pos": "SG",
-        "pun": "Jalen Green Light",
-        "gp": 2,
-        "ppg": 15.5,
-        "apg": 2.5,
-        "rpg": 3,
-        "spg": 1,
         "bpg": 0
       }
     ],
@@ -2935,26 +2935,12 @@
         "team": "MIL",
         "pos": "PF",
         "pun": "Jaime Vibes Only",
-        "gp": 1,
-        "ppg": 20,
-        "apg": 5,
-        "rpg": 7,
-        "spg": 1,
-        "bpg": 0
-      },
-      {
-        "id": "nateament_mil",
-        "first": "Nate",
-        "last": "Ament",
-        "team": "MIL",
-        "pos": "PF",
-        "pun": "Livin' on a Ament",
-        "gp": 1,
-        "ppg": 19,
-        "apg": 2,
-        "rpg": 5,
-        "spg": 0,
-        "bpg": 1
+        "gp": 2,
+        "ppg": 21,
+        "apg": 4,
+        "rpg": 3.5,
+        "spg": 0.5,
+        "bpg": 0.5
       },
       {
         "id": "johncollins_det",
@@ -3011,6 +2997,20 @@
         "rpg": 10,
         "spg": 0,
         "bpg": 1
+      },
+      {
+        "id": "ruihachimura_lac",
+        "first": "Rui",
+        "last": "Hachimura",
+        "team": "LAC",
+        "pos": "PF",
+        "pun": "The Hachimura Show",
+        "gp": 1,
+        "ppg": 16,
+        "apg": 0,
+        "rpg": 11,
+        "spg": 1,
+        "bpg": 0
       }
     ],
     "C": [
@@ -3197,6 +3197,20 @@
         "bpg": 1
       },
       {
+        "id": "zachedey_mem",
+        "first": "Zach",
+        "last": "Edey",
+        "team": "MEM",
+        "pos": "C",
+        "pun": "Edey-A-Palooza",
+        "gp": 2,
+        "ppg": 12,
+        "apg": 1.5,
+        "rpg": 9.5,
+        "spg": 0.5,
+        "bpg": 0
+      },
+      {
         "id": "walkerkessler_lal",
         "first": "Walker",
         "last": "Kessler",
@@ -3209,20 +3223,6 @@
         "rpg": 12,
         "spg": 2,
         "bpg": 1
-      },
-      {
-        "id": "tolusmith_det",
-        "first": "Tolu",
-        "last": "Smith",
-        "team": "DET",
-        "pos": "C",
-        "pun": "Straight Outta Smith",
-        "gp": 1,
-        "ppg": 11,
-        "apg": 0,
-        "rpg": 10,
-        "spg": 0,
-        "bpg": 2
       }
     ]
   }
