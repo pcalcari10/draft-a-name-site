@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:22:58.297Z",
+  "generatedAt": "2026-12-14T18:09:42.634Z",
   "season": "20262027",
   "seasonTotals": {
     "C": [
@@ -90,7 +90,7 @@
         "last": "Matthews",
         "team": "TOR",
         "pos": "C",
-        "pts": 37,
+        "pts": 38,
         "pun": "The Matthews Mavericks"
       },
       {
@@ -112,13 +112,13 @@
         "pun": "Cooley's Fantasy Fortress"
       },
       {
-        "id": "tagethompson_buf",
-        "first": "Tage",
-        "last": "Thompson",
-        "team": "BUF",
+        "id": "jakeguentzel_tbl",
+        "first": "Jake",
+        "last": "Guentzel",
+        "team": "TBL",
         "pos": "C",
-        "pts": 35,
-        "pun": "The Tage Against The Machine"
+        "pts": 36,
+        "pun": "Guentzel's Fantasy Fortress"
       },
       {
         "id": "robertthomas_stl",
@@ -126,17 +126,17 @@
         "last": "Thomas",
         "team": "STL",
         "pos": "C",
-        "pts": 35,
+        "pts": 36,
         "pun": "Thomas's Fantasy Fortress"
       },
       {
-        "id": "jakeguentzel_tbl",
-        "first": "Jake",
-        "last": "Guentzel",
-        "team": "TBL",
+        "id": "tagethompson_buf",
+        "first": "Tage",
+        "last": "Thompson",
+        "team": "BUF",
         "pos": "C",
-        "pts": 34,
-        "pun": "Guentzel's Fantasy Fortress"
+        "pts": 35,
+        "pun": "The Tage Against The Machine"
       }
     ],
     "LW": [
@@ -159,6 +159,15 @@
         "pun": "Kyle Connor McDavid Pastrnak"
       },
       {
+        "id": "cuttergauthier_ana",
+        "first": "Cutter",
+        "last": "Gauthier",
+        "team": "ANA",
+        "pos": "LW",
+        "pts": 41,
+        "pun": "Gauthier's Fantasy Fortress"
+      },
+      {
         "id": "jasonrobertson_dal",
         "first": "Jason",
         "last": "Robertson",
@@ -175,15 +184,6 @@
         "pos": "LW",
         "pts": 40,
         "pun": "What the Tkachuk?!"
-      },
-      {
-        "id": "cuttergauthier_ana",
-        "first": "Cutter",
-        "last": "Gauthier",
-        "team": "ANA",
-        "pos": "LW",
-        "pts": 39,
-        "pun": "Gauthier's Fantasy Fortress"
       },
       {
         "id": "mattboldy_min",
@@ -350,6 +350,15 @@
         "pun": "Boeser’s Castle"
       },
       {
+        "id": "jimmysnuggerud_stl",
+        "first": "Jimmy",
+        "last": "Snuggerud",
+        "team": "STL",
+        "pos": "RW",
+        "pts": 30,
+        "pun": "Snuggerud As A Bug In A Rug"
+      },
+      {
         "id": "jackquinn_buf",
         "first": "Jack",
         "last": "Quinn",
@@ -366,15 +375,6 @@
         "pos": "RW",
         "pts": 30,
         "pun": "Arseny Vibes Only"
-      },
-      {
-        "id": "jimmysnuggerud_stl",
-        "first": "Jimmy",
-        "last": "Snuggerud",
-        "team": "STL",
-        "pos": "RW",
-        "pts": 29,
-        "pun": "Snuggerud As A Bug In A Rug"
       },
       {
         "id": "markstone_vgk",
@@ -433,6 +433,15 @@
         "pun": "The Quinn Hughes Cruise Control"
       },
       {
+        "id": "jacksonlacombe_ana",
+        "first": "Jackson",
+        "last": "LaCombe",
+        "team": "ANA",
+        "pos": "D",
+        "pts": 36,
+        "pun": "LaCombe Your Hair"
+      },
+      {
         "id": "romanjosi_nsh",
         "first": "Roman",
         "last": "Josi",
@@ -440,15 +449,6 @@
         "pos": "D",
         "pts": 35,
         "pun": "The Outlaw Josi Wales"
-      },
-      {
-        "id": "jacksonlacombe_ana",
-        "first": "Jackson",
-        "last": "LaCombe",
-        "team": "ANA",
-        "pos": "D",
-        "pts": 34,
-        "pun": "LaCombe Your Hair"
       },
       {
         "id": "adamfox_nyr",
@@ -559,6 +559,15 @@
         "pun": "How I Met Your Montour"
       },
       {
+        "id": "johncarlson_wsh",
+        "first": "John",
+        "last": "Carlson",
+        "team": "TBL",
+        "pos": "D",
+        "pts": 25,
+        "pun": "Carlson's Fantasy Fortress"
+      },
+      {
         "id": "devontoews_col",
         "first": "Devon",
         "last": "Toews",
@@ -568,6 +577,15 @@
         "pun": "Toews Me Bro"
       },
       {
+        "id": "philipbroberg_stl",
+        "first": "Philip",
+        "last": "Broberg",
+        "team": "STL",
+        "pos": "D",
+        "pts": 24,
+        "pun": "Broberg's Fantasy Fortress"
+      },
+      {
         "id": "eliaspettersson_van2",
         "first": "Elias",
         "last": "Pettersson",
@@ -575,24 +593,6 @@
         "pos": "D",
         "pts": 24,
         "pun": "Pettersson's Fantasy Fortress"
-      },
-      {
-        "id": "filiphronek_van",
-        "first": "Filip",
-        "last": "Hronek",
-        "team": "VAN",
-        "pos": "D",
-        "pts": 24,
-        "pun": "Hronek's Fantasy Fortress"
-      },
-      {
-        "id": "philipbroberg_stl",
-        "first": "Philip",
-        "last": "Broberg",
-        "team": "STL",
-        "pos": "D",
-        "pts": 23,
-        "pun": "Broberg's Fantasy Fortress"
       }
     ],
     "G": [
