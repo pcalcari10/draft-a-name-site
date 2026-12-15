@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T11:27:01.650Z",
+  "generatedAt": "2026-12-15T08:10:16.917Z",
   "season": "2026",
   "week": 14,
   "thisWeek": {
@@ -259,6 +259,15 @@
         "pun": "Bill, The Running Back Guy"
       },
       {
+        "id": "bhayshultuten_jac",
+        "first": "Bhayshul",
+        "last": "Tuten",
+        "team": "JAC",
+        "pos": "RB",
+        "pts": 13.9,
+        "pun": "King Tuten-khamun"
+      },
+      {
         "id": "christianmccaffrey_sf",
         "first": "Christian",
         "last": "McCaffrey",
@@ -320,15 +329,6 @@
         "pos": "RB",
         "pts": 11,
         "pun": "Jordan Vibes Only"
-      },
-      {
-        "id": "jonahcoleman_den",
-        "first": "Jonah",
-        "last": "Coleman",
-        "team": "DEN",
-        "pos": "RB",
-        "pts": 10.9,
-        "pun": "In Coleman We Trust"
       }
     ],
     "WR": [
@@ -403,6 +403,15 @@
         "pos": "WR",
         "pts": 24.6,
         "pun": "Quentin's Excellent Adventure"
+      },
+      {
+        "id": "jakobimeyers_jac",
+        "first": "Jakobi",
+        "last": "Meyers",
+        "team": "JAC",
+        "pos": "WR",
+        "pts": 23.8,
+        "pun": "Jakobi-Wan Kenobi"
       },
       {
         "id": "carnelltate_ten",
@@ -538,15 +547,6 @@
         "pos": "WR",
         "pts": 15,
         "pun": "Ja'Marrvelous"
-      },
-      {
-        "id": "deebosamuelsr_sf",
-        "first": "Deebo",
-        "last": "Samuel",
-        "team": "SF",
-        "pos": "WR",
-        "pts": 14.2,
-        "pun": "Finding Deebo"
       }
     ],
     "TE": [
@@ -724,6 +724,15 @@
         "pun": "Matt's Excellent Adventure"
       },
       {
+        "id": "chrisboswell_pit",
+        "first": "Chris",
+        "last": "Boswell",
+        "team": "PIT",
+        "pos": "K",
+        "pts": 11,
+        "pun": "Chris & Chill"
+      },
+      {
         "id": "eddypineiro_sf",
         "first": "Eddy",
         "last": "Pineiro",
@@ -740,15 +749,6 @@
         "pos": "K",
         "pts": 11,
         "pun": "Andre's Excellent Adventure"
-      },
-      {
-        "id": "ryanfitzgerald_car",
-        "first": "Ryan",
-        "last": "Fitzgerald",
-        "team": "CAR",
-        "pos": "K",
-        "pts": 11,
-        "pun": "Fitzgerald-A-Palooza"
       }
     ]
   },
@@ -850,7 +850,7 @@
         "last": "Lawrence",
         "team": "JAC",
         "pos": "QB",
-        "pts": 223.7,
+        "pts": 231.9,
         "pun": "Long Arm of the Lawrence"
       },
       {
@@ -991,6 +991,15 @@
         "pun": "Williams-Sonoma Touchdowns"
       },
       {
+        "id": "jaylenwarren_pit",
+        "first": "Jaylen",
+        "last": "Warren",
+        "team": "PIT",
+        "pos": "RB",
+        "pts": 181.5,
+        "pun": "This is Your Final Warren"
+      },
+      {
         "id": "rhamondrestevenson_ne",
         "first": "Rhamondre",
         "last": "Stevenson",
@@ -1009,13 +1018,13 @@
         "pun": "High-Speed Chase"
       },
       {
-        "id": "jaylenwarren_pit",
-        "first": "Jaylen",
-        "last": "Warren",
-        "team": "PIT",
+        "id": "bhayshultuten_jac",
+        "first": "Bhayshul",
+        "last": "Tuten",
+        "team": "JAC",
         "pos": "RB",
-        "pts": 172.1,
-        "pun": "This is Your Final Warren"
+        "pts": 169.7,
+        "pun": "King Tuten-khamun"
       },
       {
         "id": "blakecorum_lar",
@@ -1025,15 +1034,6 @@
         "pos": "RB",
         "pts": 169.1,
         "pun": "Lack of de-Corum"
-      },
-      {
-        "id": "bhayshultuten_jac",
-        "first": "Bhayshul",
-        "last": "Tuten",
-        "team": "JAC",
-        "pos": "RB",
-        "pts": 155.8,
-        "pun": "King Tuten-khamun"
       },
       {
         "id": "aaronjonessr_min",
@@ -1281,6 +1281,15 @@
         "pun": "Washington Wizards"
       },
       {
+        "id": "jakobimeyers_jac",
+        "first": "Jakobi",
+        "last": "Meyers",
+        "team": "JAC",
+        "pos": "WR",
+        "pts": 147.6,
+        "pun": "Jakobi-Wan Kenobi"
+      },
+      {
         "id": "stefondiggs_was",
         "first": "Stefon",
         "last": "Diggs",
@@ -1288,15 +1297,6 @@
         "pos": "WR",
         "pts": 147.5,
         "pun": "Can You Digg It?"
-      },
-      {
-        "id": "khalilshakir_buf",
-        "first": "Khalil",
-        "last": "Shakir",
-        "team": "BUF",
-        "pos": "WR",
-        "pts": 146.6,
-        "pun": "Shake and Bake"
       }
     ],
     "TE": [
@@ -1373,6 +1373,15 @@
         "pun": "Sam LaPorta Potty"
       },
       {
+        "id": "patfreiermuth_pit",
+        "first": "Pat",
+        "last": "Freiermuth",
+        "team": "PIT",
+        "pos": "TE",
+        "pts": 122.6,
+        "pun": "The Muth Is Luth"
+      },
+      {
         "id": "daltonkincaid_buf",
         "first": "Dalton",
         "last": "Kincaid",
@@ -1380,15 +1389,6 @@
         "pos": "TE",
         "pts": 117.9,
         "pun": "Dalton Abbey"
-      },
-      {
-        "id": "patfreiermuth_pit",
-        "first": "Pat",
-        "last": "Freiermuth",
-        "team": "PIT",
-        "pos": "TE",
-        "pts": 113.4,
-        "pun": "The Muth Is Luth"
       },
       {
         "id": "hunterhenry_ne",
@@ -1429,6 +1429,15 @@
         "pun": "Livin' on a Sanders"
       },
       {
+        "id": "camlittle_jac",
+        "first": "Cam",
+        "last": "Little",
+        "team": "JAC",
+        "pos": "K",
+        "pts": 135,
+        "pun": "Cam's Excellent Adventure"
+      },
+      {
         "id": "tylerbass_buf",
         "first": "Tyler",
         "last": "Bass",
@@ -1465,13 +1474,13 @@
         "pun": "Reichard Happens"
       },
       {
-        "id": "camlittle_jac",
-        "first": "Cam",
-        "last": "Little",
-        "team": "JAC",
+        "id": "chrisboswell_pit",
+        "first": "Chris",
+        "last": "Boswell",
+        "team": "PIT",
         "pos": "K",
-        "pts": 126,
-        "pun": "Cam's Excellent Adventure"
+        "pts": 123,
+        "pun": "Chris & Chill"
       },
       {
         "id": "evanmcpherson_cin",
@@ -1490,15 +1499,6 @@
         "pos": "K",
         "pts": 117,
         "pun": "All Bates, No Filler"
-      },
-      {
-        "id": "cairosantos_chi",
-        "first": "Cairo",
-        "last": "Santos",
-        "team": "CHI",
-        "pos": "K",
-        "pts": 116,
-        "pun": "Santos of Fame"
       }
     ]
   }
