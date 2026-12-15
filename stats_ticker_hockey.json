@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T18:09:42.634Z",
+  "generatedAt": "2026-12-15T00:09:47.947Z",
   "season": "20262027",
   "seasonTotals": {
     "C": [
@@ -58,6 +58,15 @@
         "pun": "The Eichel Tower of Power"
       },
       {
+        "id": "timsttzle_ott",
+        "first": "Tim",
+        "last": "Stützle",
+        "team": "OTT",
+        "pos": "C",
+        "pts": 41,
+        "pun": "Tim Stützle and the Fantasy Machine"
+      },
+      {
         "id": "markscheifele_wpg",
         "first": "Mark",
         "last": "Scheifele",
@@ -65,15 +74,6 @@
         "pos": "C",
         "pts": 41,
         "pun": "Scheifele's Fantasy Fortress"
-      },
-      {
-        "id": "timsttzle_ott",
-        "first": "Tim",
-        "last": "Stützle",
-        "team": "OTT",
-        "pos": "C",
-        "pts": 39,
-        "pun": "Tim Stützle and the Fantasy Machine"
       },
       {
         "id": "stevenstamkos_nsh",
@@ -213,6 +213,15 @@
         "pun": "The Panarin Powerhouse"
       },
       {
+        "id": "zachbenson_buf",
+        "first": "Zach",
+        "last": "Benson",
+        "team": "BUF",
+        "pos": "LW",
+        "pts": 32,
+        "pun": "Zach Benson and Beaker"
+      },
+      {
         "id": "artturilehkonen_col",
         "first": "Artturi",
         "last": "Lehkonen",
@@ -247,15 +256,6 @@
         "pos": "LW",
         "pts": 30,
         "pun": "Lafrenière's Fantasy Fortress"
-      },
-      {
-        "id": "zachbenson_buf",
-        "first": "Zach",
-        "last": "Benson",
-        "team": "BUF",
-        "pos": "LW",
-        "pts": 30,
-        "pun": "Zach Benson and Beaker"
       },
       {
         "id": "ivarstenberg_sjs",
@@ -341,6 +341,15 @@
         "pun": "Blake's Fantasy Fortress"
       },
       {
+        "id": "jackquinn_buf",
+        "first": "Jack",
+        "last": "Quinn",
+        "team": "BUF",
+        "pos": "RW",
+        "pts": 31,
+        "pun": "Quinn's Fantasy Fortress"
+      },
+      {
         "id": "brockboeser_van",
         "first": "Brock",
         "last": "Boeser",
@@ -357,15 +366,6 @@
         "pos": "RW",
         "pts": 30,
         "pun": "Snuggerud As A Bug In A Rug"
-      },
-      {
-        "id": "jackquinn_buf",
-        "first": "Jack",
-        "last": "Quinn",
-        "team": "BUF",
-        "pos": "RW",
-        "pts": 30,
-        "pun": "Quinn's Fantasy Fortress"
       },
       {
         "id": "arsenygritsyuk_njd",
@@ -577,6 +577,15 @@
         "pun": "Toews Me Bro"
       },
       {
+        "id": "rasmusdahlin_buf",
+        "first": "Rasmus",
+        "last": "Dahlin",
+        "team": "BUF",
+        "pos": "D",
+        "pts": 24,
+        "pun": "Oh, My Dahlin Clementine"
+      },
+      {
         "id": "philipbroberg_stl",
         "first": "Philip",
         "last": "Broberg",
@@ -584,15 +593,6 @@
         "pos": "D",
         "pts": 24,
         "pun": "Broberg's Fantasy Fortress"
-      },
-      {
-        "id": "eliaspettersson_van2",
-        "first": "Elias",
-        "last": "Pettersson",
-        "team": "VAN",
-        "pos": "D",
-        "pts": 24,
-        "pun": "Pettersson's Fantasy Fortress"
       }
     ],
     "G": [
@@ -690,10 +690,357 @@
   },
   "weekStart": "2026-12-14",
   "thisWeek": {
-    "C": [],
-    "LW": [],
-    "RW": [],
-    "D": [],
-    "G": []
+    "C": [
+      {
+        "id": "timsttzle_ott",
+        "first": "Tim",
+        "last": "Stützle",
+        "team": "OTT",
+        "pos": "C",
+        "pts": 2,
+        "pun": "Tim Stützle and the Fantasy Machine"
+      },
+      {
+        "id": "joshnorris_buf",
+        "first": "Josh",
+        "last": "Norris",
+        "team": "BUF",
+        "pos": "C",
+        "pts": 1,
+        "pun": "Norris's Fantasy Fortress"
+      },
+      {
+        "id": "konstahelenius_buf",
+        "first": "Konsta",
+        "last": "Helenius",
+        "team": "BUF",
+        "pos": "C",
+        "pts": 1,
+        "pun": "Konsta Vibes Only"
+      },
+      {
+        "id": "ridlygreig_ott",
+        "first": "Ridly",
+        "last": "Greig",
+        "team": "OTT",
+        "pos": "C",
+        "pts": 1,
+        "pun": "Greig's Fantasy Fortress"
+      },
+      {
+        "id": "samcarrick_nyr",
+        "first": "Sam",
+        "last": "Carrick",
+        "team": "BUF",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Carrick's Fantasy Fortress"
+      },
+      {
+        "id": "peytonkrebs_buf",
+        "first": "Peyton",
+        "last": "Krebs",
+        "team": "BUF",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Krebs Cycle"
+      },
+      {
+        "id": "tysonkozak_buf",
+        "first": "Tyson",
+        "last": "Kozak",
+        "team": "BUF",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Kozak Horseman"
+      },
+      {
+        "id": "tagethompson_buf",
+        "first": "Tage",
+        "last": "Thompson",
+        "team": "BUF",
+        "pos": "C",
+        "pts": 0,
+        "pun": "The Tage Against The Machine"
+      },
+      {
+        "id": "shanepinto_ott",
+        "first": "Shane",
+        "last": "Pinto",
+        "team": "OTT",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Pork and Pinto Beans"
+      },
+      {
+        "id": "nickcousins_ott",
+        "first": "Nick",
+        "last": "Cousins",
+        "team": "OTT",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Cousins's Fantasy Fortress"
+      },
+      {
+        "id": "dylancozens_ott",
+        "first": "Dylan",
+        "last": "Cozens",
+        "team": "OTT",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Cozens's Fantasy Fortress"
+      },
+      {
+        "id": "stephenhalliday_ott",
+        "first": "Stephen",
+        "last": "Halliday",
+        "team": "OTT",
+        "pos": "C",
+        "pts": 0,
+        "pun": "Stephen Vibes Only"
+      }
+    ],
+    "LW": [
+      {
+        "id": "zachbenson_buf",
+        "first": "Zach",
+        "last": "Benson",
+        "team": "BUF",
+        "pos": "LW",
+        "pts": 2,
+        "pun": "Zach Benson and Beaker"
+      },
+      {
+        "id": "jasonzucker_buf",
+        "first": "Jason",
+        "last": "Zucker",
+        "team": "BUF",
+        "pos": "LW",
+        "pts": 1,
+        "pun": "Zucker's Fantasy Fortress"
+      },
+      {
+        "id": "beckmalenstyn_buf",
+        "first": "Beck",
+        "last": "Malenstyn",
+        "team": "BUF",
+        "pos": "LW",
+        "pts": 0,
+        "pun": "Malenstyn's Fantasy Fortress"
+      },
+      {
+        "id": "fabianzetterlund_ott",
+        "first": "Fabian",
+        "last": "Zetterlund",
+        "team": "OTT",
+        "pos": "LW",
+        "pts": 0,
+        "pun": "Zetterlund's Fantasy Fortress"
+      },
+      {
+        "id": "andreburakovsky_chi",
+        "first": "Andre",
+        "last": "Burakovsky",
+        "team": "OTT",
+        "pos": "LW",
+        "pts": 0,
+        "pun": "Burakovsky's Fantasy Fortress"
+      }
+    ],
+    "RW": [
+      {
+        "id": "jackquinn_buf",
+        "first": "Jack",
+        "last": "Quinn",
+        "team": "BUF",
+        "pos": "RW",
+        "pts": 1,
+        "pun": "Quinn's Fantasy Fortress"
+      },
+      {
+        "id": "claudegiroux_ott",
+        "first": "Claude",
+        "last": "Giroux",
+        "team": "OTT",
+        "pos": "RW",
+        "pts": 1,
+        "pun": "The Giroux Gladiators"
+      },
+      {
+        "id": "joshdoan_buf",
+        "first": "Josh",
+        "last": "Doan",
+        "team": "BUF",
+        "pos": "RW",
+        "pts": 0,
+        "pun": "Doan and Out"
+      },
+      {
+        "id": "drakebatherson_ott",
+        "first": "Drake",
+        "last": "Batherson",
+        "team": "OTT",
+        "pos": "RW",
+        "pts": 0,
+        "pun": "Bed, Batherson & Beyond"
+      },
+      {
+        "id": "michaelamadio_ott",
+        "first": "Michael",
+        "last": "Amadio",
+        "team": "OTT",
+        "pos": "RW",
+        "pts": 0,
+        "pun": "Amadio's Fantasy Fortress"
+      },
+      {
+        "id": "haydenhodgson_ott",
+        "first": "Hayden",
+        "last": "Hodgson",
+        "team": "OTT",
+        "pos": "RW",
+        "pts": 0,
+        "pun": "Hayden Hodgson and the Fantasy Machine"
+      }
+    ],
+    "D": [
+      {
+        "id": "rasmusdahlin_buf",
+        "first": "Rasmus",
+        "last": "Dahlin",
+        "team": "BUF",
+        "pos": "D",
+        "pts": 1,
+        "pun": "Oh, My Dahlin Clementine"
+      },
+      {
+        "id": "tylerkleven_ott",
+        "first": "Tyler",
+        "last": "Kleven",
+        "team": "OTT",
+        "pos": "D",
+        "pts": 1,
+        "pun": "A mistake plus Tyler Kleven gets you home by 7"
+      },
+      {
+        "id": "thomaschabot_ott",
+        "first": "Thomas",
+        "last": "Chabot",
+        "team": "OTT",
+        "pos": "D",
+        "pts": 1,
+        "pun": "Chabot's Fantasy Fortress"
+      },
+      {
+        "id": "olenzellweger_ana",
+        "first": "Olen",
+        "last": "Zellweger",
+        "team": "BUF",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Olen Renee Zellweger"
+      },
+      {
+        "id": "conortimmins_buf",
+        "first": "Conor",
+        "last": "Timmins",
+        "team": "BUF",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Conor Timmins and the Fantasy Machine"
+      },
+      {
+        "id": "owenpower_buf",
+        "first": "Owen",
+        "last": "Power",
+        "team": "BUF",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Owen Power Up"
+      },
+      {
+        "id": "louiscrevier_chi",
+        "first": "Louis",
+        "last": "Crevier",
+        "team": "BUF",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Crevier's Fantasy Fortress"
+      },
+      {
+        "id": "artemzub_ott",
+        "first": "Artem",
+        "last": "Zub",
+        "team": "OTT",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Zub's Fantasy Fortress"
+      },
+      {
+        "id": "jordanspence_ott",
+        "first": "Jordan",
+        "last": "Spence",
+        "team": "OTT",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Spence's Fantasy Fortress"
+      },
+      {
+        "id": "nikolasmatinpalo_ott",
+        "first": "Nikolas",
+        "last": "Matinpalo",
+        "team": "OTT",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Matinpalo's Fantasy Fortress"
+      },
+      {
+        "id": "jakesanderson_ott",
+        "first": "Jake",
+        "last": "Sanderson",
+        "team": "OTT",
+        "pos": "D",
+        "pts": 0,
+        "pun": "Jake Sanderson Sisters"
+      }
+    ],
+    "G": [
+      {
+        "id": "alexlyon_buf",
+        "first": "Alex",
+        "last": "Lyon",
+        "team": "BUF",
+        "pos": "G",
+        "pts": 0,
+        "pun": "Why You Always Lyon?"
+      },
+      {
+        "id": "coltenellis_buf",
+        "first": "Colten",
+        "last": "Ellis",
+        "team": "BUF",
+        "pos": "G",
+        "pts": 0,
+        "pun": "Ellis's Fantasy Fortress"
+      },
+      {
+        "id": "samuelersson_phi",
+        "first": "Samuel",
+        "last": "Ersson",
+        "team": "OTT",
+        "pos": "G",
+        "pts": 0,
+        "pun": "Ersson's Fantasy Fortress"
+      },
+      {
+        "id": "linusullmark_ott",
+        "first": "Linus",
+        "last": "Ullmark",
+        "team": "OTT",
+        "pos": "G",
+        "pts": 0,
+        "pun": "Ullmark's Fantasy Fortress"
+      }
+    ]
   }
 }
