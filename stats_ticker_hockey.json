@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:13:35.245Z",
+  "generatedAt": "2026-12-16T04:58:10.362Z",
   "season": "20262027",
   "seasonTotals": {
     "C": [
@@ -678,13 +678,13 @@
         "pun": "Vasi and Desist"
       },
       {
-        "id": "karelvejmelka_uta",
-        "first": "Karel",
-        "last": "Vejmelka",
-        "team": "UTA",
+        "id": "joelhofer_stl",
+        "first": "Joel",
+        "last": "Hofer",
+        "team": "STL",
         "pos": "G",
         "pts": 13,
-        "pun": "Vejmelka's Fantasy Fortress"
+        "pun": "Hofer's Fantasy Fortress"
       }
     ]
   },
@@ -928,6 +928,15 @@
         "pun": "Cates's Fantasy Fortress"
       },
       {
+        "id": "anderslee_nyi",
+        "first": "Anders",
+        "last": "Lee",
+        "team": "UTA",
+        "pos": "LW",
+        "pts": 1,
+        "pun": "Lee's Fantasy Fortress"
+      },
+      {
         "id": "artturilehkonen_col",
         "first": "Artturi",
         "last": "Lehkonen",
@@ -953,15 +962,6 @@
         "pos": "LW",
         "pts": 1,
         "pun": "O'Connor's Fantasy Fortress"
-      },
-      {
-        "id": "kiefersherwood_van",
-        "first": "Kiefer",
-        "last": "Sherwood",
-        "team": "SJS",
-        "pos": "LW",
-        "pts": 1,
-        "pun": "Kiefer Sherwood Forest"
       }
     ],
     "RW": [
@@ -1000,6 +1000,15 @@
         "pos": "RW",
         "pts": 2,
         "pun": "Michkov's Fantasy Fortress"
+      },
+      {
+        "id": "claytonkeller_uta",
+        "first": "Clayton",
+        "last": "Keller",
+        "team": "UTA",
+        "pos": "RW",
+        "pts": 2,
+        "pun": "Natural Born Keller"
       },
       {
         "id": "dylanguenther_uta",
@@ -1065,13 +1074,13 @@
         "pun": "The Caufield Paradox"
       },
       {
-        "id": "claytonkeller_uta",
-        "first": "Clayton",
-        "last": "Keller",
+        "id": "kaileryamamoto_uta",
+        "first": "Kailer",
+        "last": "Yamamoto",
         "team": "UTA",
         "pos": "RW",
         "pts": 1,
-        "pun": "Natural Born Keller"
+        "pun": "Yamamoto's Fantasy Fortress"
       },
       {
         "id": "jjpeterka_uta",
@@ -1090,15 +1099,6 @@
         "pos": "RW",
         "pts": 1,
         "pun": "I Can Make Your Hands Klapka"
-      },
-      {
-        "id": "matveigridin_cgy",
-        "first": "Matvei",
-        "last": "Gridin",
-        "team": "CGY",
-        "pos": "RW",
-        "pts": 1,
-        "pun": "Matvei Gridin and the Fantasy Machine"
       }
     ],
     "D": [
@@ -1146,6 +1146,15 @@
         "pos": "D",
         "pts": 2,
         "pun": "Karlsson's Fantasy Fortress"
+      },
+      {
+        "id": "matthewschaefer_nyi",
+        "first": "Matthew",
+        "last": "Schaefer",
+        "team": "NYI",
+        "pos": "D",
+        "pts": 2,
+        "pun": "Schaefer's Fantasy Fortress"
       },
       {
         "id": "conortimmins_buf",
@@ -1220,6 +1229,15 @@
         "pun": "The Dobson's Defenders"
       },
       {
+        "id": "zacjones_uta",
+        "first": "Zac",
+        "last": "Jones",
+        "team": "UTA",
+        "pos": "D",
+        "pts": 1,
+        "pun": "Zac Vibes Only"
+      },
+      {
         "id": "mackenzieweegar_cgy",
         "first": "MacKenzie",
         "last": "Weegar",
@@ -1263,24 +1281,6 @@
         "pos": "D",
         "pts": 1,
         "pun": "Schenn's Fantasy Fortress"
-      },
-      {
-        "id": "michaelkesselring_buf",
-        "first": "Michael",
-        "last": "Kesselring",
-        "team": "SJS",
-        "pos": "D",
-        "pts": 1,
-        "pun": "Made the Kesselring In 12 Parsecs"
-      },
-      {
-        "id": "dmitryorlov_sjs",
-        "first": "Dmitry",
-        "last": "Orlov",
-        "team": "SJS",
-        "pos": "D",
-        "pts": 1,
-        "pun": "K2S-Orlov"
       }
     ],
     "G": [
