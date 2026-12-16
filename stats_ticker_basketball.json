@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:43:34.181Z",
+  "generatedAt": "2026-12-16T04:12:05.527Z",
   "season": "2026",
   "isLastSeason": false,
   "fantasyLeaders": {
@@ -1435,6 +1435,16 @@
         "pts": 44.3
       },
       {
+        "id": "jamesharden_cle",
+        "first": "James",
+        "last": "Harden",
+        "team": "CLE",
+        "pos": "PG",
+        "pun": "Go Harden Or Go Home",
+        "gp": 1,
+        "pts": 43.5
+      },
+      {
         "id": "boneshyland_min",
         "first": "Bones",
         "last": "Hyland",
@@ -1543,16 +1553,6 @@
         "pun": "Ice Trae",
         "gp": 1,
         "pts": 29.6
-      },
-      {
-        "id": "kingstonflemings_atl",
-        "first": "Kingston",
-        "last": "Flemings",
-        "team": "ATL",
-        "pos": "PG",
-        "pun": "Kingston Three-Os",
-        "gp": 1,
-        "pts": 29.4
       }
     ],
     "SG": [
@@ -1587,6 +1587,16 @@
         "pts": 57.4
       },
       {
+        "id": "stephoncastle_sas",
+        "first": "Stephon",
+        "last": "Castle",
+        "team": "SAS",
+        "pos": "SG",
+        "pun": "Castle Happens",
+        "gp": 1,
+        "pts": 55.2
+      },
+      {
         "id": "austinreaves_lal",
         "first": "Austin",
         "last": "Reaves",
@@ -1595,6 +1605,16 @@
         "pun": "Austin Reaves and the Fantasy Machine",
         "gp": 1,
         "pts": 49.6
+      },
+      {
+        "id": "donovanmitchell_cle",
+        "first": "Donovan",
+        "last": "Mitchell",
+        "team": "CLE",
+        "pos": "SG",
+        "pun": "Spider-Verse Mitchell",
+        "gp": 1,
+        "pts": 48.7
       },
       {
         "id": "dysondaniels_atl",
@@ -1685,26 +1705,6 @@
         "pun": "In Shamet We Trust",
         "gp": 1,
         "pts": 32
-      },
-      {
-        "id": "desmondbane_orl",
-        "first": "Desmond",
-        "last": "Bane",
-        "team": "ORL",
-        "pos": "SG",
-        "pun": "Bane Happens",
-        "gp": 1,
-        "pts": 31.6
-      },
-      {
-        "id": "deanthonymelton_gsw",
-        "first": "De'Anthony",
-        "last": "Melton",
-        "team": "GSW",
-        "pos": "SG",
-        "pun": "The Melton Show",
-        "gp": 1,
-        "pts": 30.4
       }
     ],
     "SF": [
@@ -2013,6 +2013,16 @@
     ],
     "C": [
       {
+        "id": "victorwembanyama_sas",
+        "first": "Victor",
+        "last": "Wembanyama",
+        "team": "SAS",
+        "pos": "C",
+        "pun": "Sir This Is A Wemby's",
+        "gp": 1,
+        "pts": 58.9
+      },
+      {
         "id": "joelembiid_phi",
         "first": "Joel",
         "last": "Embiid",
@@ -2071,6 +2081,16 @@
         "pun": "KAT In The Hat",
         "gp": 1,
         "pts": 35.6
+      },
+      {
+        "id": "jarrettallen_cle",
+        "first": "Jarrett",
+        "last": "Allen",
+        "team": "CLE",
+        "pos": "C",
+        "pun": "The Allen Show",
+        "gp": 1,
+        "pts": 34.4
       },
       {
         "id": "onyekaokongwu_atl",
@@ -2141,26 +2161,6 @@
         "pun": "Hayes-A-Palooza",
         "gp": 1,
         "pts": 30.6
-      },
-      {
-        "id": "alexsarr_was",
-        "first": "Alex",
-        "last": "Sarr",
-        "team": "WAS",
-        "pos": "C",
-        "pun": "Dancin' with the Sarrs",
-        "gp": 1,
-        "pts": 28.8
-      },
-      {
-        "id": "khamanmaluach_phx",
-        "first": "Khaman",
-        "last": "Maluach",
-        "team": "PHX",
-        "pos": "C",
-        "pun": "All Maluach, No Filler",
-        "gp": 1,
-        "pts": 28.5
       }
     ]
   },
@@ -2248,6 +2248,20 @@
         "apg": 4,
         "rpg": 3,
         "spg": 2,
+        "bpg": 0
+      },
+      {
+        "id": "jamesharden_cle",
+        "first": "James",
+        "last": "Harden",
+        "team": "CLE",
+        "pos": "PG",
+        "pun": "Go Harden Or Go Home",
+        "gp": 1,
+        "ppg": 24,
+        "apg": 9,
+        "rpg": 5,
+        "spg": 0,
         "bpg": 0
       },
       {
@@ -2361,20 +2375,6 @@
         "rpg": 2,
         "spg": 0,
         "bpg": 0
-      },
-      {
-        "id": "immanuelquickley_tor",
-        "first": "Immanuel",
-        "last": "Quickley",
-        "team": "TOR",
-        "pos": "PG",
-        "pun": "Quickley Does It",
-        "gp": 1,
-        "ppg": 17,
-        "apg": 2,
-        "rpg": 5,
-        "spg": 0,
-        "bpg": 0
       }
     ],
     "SG": [
@@ -2477,6 +2477,34 @@
         "bpg": 0
       },
       {
+        "id": "stephoncastle_sas",
+        "first": "Stephon",
+        "last": "Castle",
+        "team": "SAS",
+        "pos": "SG",
+        "pun": "Castle Happens",
+        "gp": 1,
+        "ppg": 23,
+        "apg": 14,
+        "rpg": 6,
+        "spg": 2,
+        "bpg": 0
+      },
+      {
+        "id": "donovanmitchell_cle",
+        "first": "Donovan",
+        "last": "Mitchell",
+        "team": "CLE",
+        "pos": "SG",
+        "pun": "Spider-Verse Mitchell",
+        "gp": 1,
+        "ppg": 23,
+        "apg": 7,
+        "rpg": 6,
+        "spg": 4,
+        "bpg": 0
+      },
+      {
         "id": "jalengreen_phx",
         "first": "Jalen",
         "last": "Green",
@@ -2559,34 +2587,6 @@
         "rpg": 7,
         "spg": 2,
         "bpg": 3
-      },
-      {
-        "id": "isaiahjoe_det",
-        "first": "Isaiah",
-        "last": "Joe",
-        "team": "DET",
-        "pos": "SG",
-        "pun": "Livin' on a Joe",
-        "gp": 1,
-        "ppg": 15,
-        "apg": 7,
-        "rpg": 4,
-        "spg": 2,
-        "bpg": 0
-      },
-      {
-        "id": "nickeilalexanderwalker_atl",
-        "first": "Nickeil",
-        "last": "Alexander-Walker",
-        "team": "ATL",
-        "pos": "SG",
-        "pun": "Quarter, Dime And Nickeil Alexander-Walker",
-        "gp": 1,
-        "ppg": 15,
-        "apg": 3,
-        "rpg": 1,
-        "spg": 2,
-        "bpg": 1
       }
     ],
     "SF": [
@@ -2759,6 +2759,20 @@
         "bpg": 0
       },
       {
+        "id": "devinvassell_sas",
+        "first": "Devin",
+        "last": "Vassell",
+        "team": "SAS",
+        "pos": "SF",
+        "pun": "Straight Outta Vassell",
+        "gp": 1,
+        "ppg": 16,
+        "apg": 0,
+        "rpg": 2,
+        "spg": 0,
+        "bpg": 1
+      },
+      {
         "id": "jamisonbattle_tor",
         "first": "Jamison",
         "last": "Battle",
@@ -2785,20 +2799,6 @@
         "rpg": 8,
         "spg": 0,
         "bpg": 1
-      },
-      {
-        "id": "klaythompson_mia",
-        "first": "Klay",
-        "last": "Thompson",
-        "team": "MIA",
-        "pos": "SF",
-        "pun": "Come Out and Klay",
-        "gp": 1,
-        "ppg": 14,
-        "apg": 3,
-        "rpg": 3,
-        "spg": 0,
-        "bpg": 2
       }
     ],
     "PF": [
@@ -3015,6 +3015,20 @@
     ],
     "C": [
       {
+        "id": "victorwembanyama_sas",
+        "first": "Victor",
+        "last": "Wembanyama",
+        "team": "SAS",
+        "pos": "C",
+        "pun": "Sir This Is A Wemby's",
+        "gp": 1,
+        "ppg": 39,
+        "apg": 1,
+        "rpg": 12,
+        "spg": 2,
+        "bpg": 0
+      },
+      {
         "id": "bamadebayo_mia",
         "first": "Bam",
         "last": "Adebayo",
@@ -3183,6 +3197,20 @@
         "bpg": 1
       },
       {
+        "id": "jarrettallen_cle",
+        "first": "Jarrett",
+        "last": "Allen",
+        "team": "CLE",
+        "pos": "C",
+        "pun": "The Allen Show",
+        "gp": 1,
+        "ppg": 15,
+        "apg": 2,
+        "rpg": 12,
+        "spg": 0,
+        "bpg": 1
+      },
+      {
         "id": "derikqueen_nop",
         "first": "Derik",
         "last": "Queen",
@@ -3195,34 +3223,6 @@
         "rpg": 7,
         "spg": 1,
         "bpg": 1
-      },
-      {
-        "id": "jarenjackson_uta",
-        "first": "Jaren",
-        "last": "Jackson",
-        "team": "UTA",
-        "pos": "C",
-        "pun": "Jaren's Excellent Adventure",
-        "gp": 1,
-        "ppg": 13,
-        "apg": 2,
-        "rpg": 4,
-        "spg": 1,
-        "bpg": 0
-      },
-      {
-        "id": "kelelware_mil",
-        "first": "Kel'el",
-        "last": "Ware",
-        "team": "MIL",
-        "pos": "C",
-        "pun": "Ware of Fame",
-        "gp": 1,
-        "ppg": 12,
-        "apg": 3,
-        "rpg": 8,
-        "spg": 1,
-        "bpg": 0
       }
     ]
   }
