@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:58:10.362Z",
+  "generatedAt": "2026-12-16T13:49:54.828Z",
   "season": "20262027",
   "seasonTotals": {
     "C": [
@@ -173,7 +173,7 @@
         "last": "Robertson",
         "team": "DAL",
         "pos": "LW",
-        "pts": 40,
+        "pts": 41,
         "pun": "Robertson Report"
       },
       {
@@ -283,8 +283,17 @@
         "last": "Rantanen",
         "team": "DAL",
         "pos": "RW",
-        "pts": 41,
+        "pts": 42,
         "pun": "Rantanen Claus"
+      },
+      {
+        "id": "claytonkeller_uta",
+        "first": "Clayton",
+        "last": "Keller",
+        "team": "UTA",
+        "pos": "RW",
+        "pts": 38,
+        "pun": "Natural Born Keller"
       },
       {
         "id": "mitchmarner_vgk",
@@ -294,15 +303,6 @@
         "pos": "RW",
         "pts": 38,
         "pun": "Marner's Farm"
-      },
-      {
-        "id": "claytonkeller_uta",
-        "first": "Clayton",
-        "last": "Keller",
-        "team": "UTA",
-        "pos": "RW",
-        "pts": 37,
-        "pun": "Natural Born Keller"
       },
       {
         "id": "beckettsennecke_ana",
@@ -469,6 +469,15 @@
         "pun": "Jones's Fantasy Fortress"
       },
       {
+        "id": "colehutson_wsh",
+        "first": "Cole",
+        "last": "Hutson",
+        "team": "WSH",
+        "pos": "D",
+        "pts": 32,
+        "pun": "Cole Vibes Only"
+      },
+      {
         "id": "calemakar_col",
         "first": "Cale",
         "last": "Makar",
@@ -487,15 +496,6 @@
         "pun": "Hutson Bay"
       },
       {
-        "id": "colehutson_wsh",
-        "first": "Cole",
-        "last": "Hutson",
-        "team": "WSH",
-        "pos": "D",
-        "pts": 31,
-        "pun": "Cole Vibes Only"
-      },
-      {
         "id": "erikkarlsson_pit",
         "first": "Erik",
         "last": "Karlsson",
@@ -503,6 +503,15 @@
         "pos": "D",
         "pts": 29,
         "pun": "Karlsson's Fantasy Fortress"
+      },
+      {
+        "id": "matthewschaefer_nyi",
+        "first": "Matthew",
+        "last": "Schaefer",
+        "team": "NYI",
+        "pos": "D",
+        "pts": 28,
+        "pun": "Schaefer's Fantasy Fortress"
       },
       {
         "id": "zachwerenski_cbj",
@@ -530,15 +539,6 @@
         "pos": "D",
         "pts": 26,
         "pun": "Hughes's Fantasy Fortress"
-      },
-      {
-        "id": "matthewschaefer_nyi",
-        "first": "Matthew",
-        "last": "Schaefer",
-        "team": "NYI",
-        "pos": "D",
-        "pts": 26,
-        "pun": "Schaefer's Fantasy Fortress"
       },
       {
         "id": "brandonmontour_sea",
@@ -669,6 +669,15 @@
         "pun": "Mackenzie of House Blackwood"
       },
       {
+        "id": "loganthompson_wsh",
+        "first": "Logan",
+        "last": "Thompson",
+        "team": "WSH",
+        "pos": "G",
+        "pts": 14,
+        "pun": "Logan Thompson's Run"
+      },
+      {
         "id": "andreivasilevskiy_tbl",
         "first": "Andrei",
         "last": "Vasilevskiy",
@@ -676,15 +685,6 @@
         "pos": "G",
         "pts": 13,
         "pun": "Vasi and Desist"
-      },
-      {
-        "id": "joelhofer_stl",
-        "first": "Joel",
-        "last": "Hofer",
-        "team": "STL",
-        "pos": "G",
-        "pts": 13,
-        "pun": "Hofer's Fantasy Fortress"
       }
     ]
   },
@@ -910,6 +910,15 @@
         "pun": "Arvidsson's Fantasy Fortress"
       },
       {
+        "id": "ilyaprotas_wsh",
+        "first": "Ilya",
+        "last": "Protas",
+        "team": "WSH",
+        "pos": "LW",
+        "pts": 2,
+        "pun": "Ilya Protas and the Fantasy Machine"
+      },
+      {
         "id": "sandisvilmanis_fla",
         "first": "Sandis",
         "last": "Vilmanis",
@@ -953,15 +962,6 @@
         "pos": "LW",
         "pts": 1,
         "pun": "In Makar We Trust"
-      },
-      {
-        "id": "drewoconnor_van",
-        "first": "Drew",
-        "last": "O'Connor",
-        "team": "VAN",
-        "pos": "LW",
-        "pts": 1,
-        "pun": "O'Connor's Fantasy Fortress"
       }
     ],
     "RW": [
