@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T03:48:55.983Z",
+  "generatedAt": "2026-12-28T12:38:49.344Z",
   "season": "2026",
   "week": 16,
   "thisWeek": {
@@ -21,6 +21,15 @@
         "pos": "QB",
         "pts": 24.5,
         "pun": "Rattler Your Cage"
+      },
+      {
+        "id": "dakprescott_dal",
+        "first": "Dak",
+        "last": "Prescott",
+        "team": "DAL",
+        "pos": "QB",
+        "pts": 21.9,
+        "pun": "The Boys Are Dak In Town"
       },
       {
         "id": "joeburrow_cin",
@@ -48,15 +57,6 @@
         "pos": "QB",
         "pts": 19.9,
         "pun": "Justin Time"
-      },
-      {
-        "id": "dakprescott_dal",
-        "first": "Dak",
-        "last": "Prescott",
-        "team": "DAL",
-        "pos": "QB",
-        "pts": 19.7,
-        "pun": "The Boys Are Dak In Town"
       },
       {
         "id": "cadeklubnik_nyj",
@@ -104,13 +104,13 @@
         "pun": "In Shedeur I Trust"
       },
       {
-        "id": "kirkcousins_lv",
-        "first": "Kirk",
-        "last": "Cousins",
-        "team": "LV",
+        "id": "trevorlawrence_jac",
+        "first": "Trevor",
+        "last": "Lawrence",
+        "team": "JAC",
         "pos": "QB",
-        "pts": 14.3,
-        "pun": "I Married my Cousins"
+        "pts": 14.6,
+        "pun": "Long Arm of the Lawrence"
       }
     ],
     "RB": [
@@ -309,7 +309,7 @@
         "last": "Tuten",
         "team": "JAC",
         "pos": "RB",
-        "pts": 11.3,
+        "pts": 11.5,
         "pun": "King Tuten-khamun"
       },
       {
@@ -333,6 +333,15 @@
     ],
     "WR": [
       {
+        "id": "georgepickens_dal",
+        "first": "George",
+        "last": "Pickens",
+        "team": "DAL",
+        "pos": "WR",
+        "pts": 31.3,
+        "pun": "Slim Pickens"
+      },
+      {
         "id": "jaxonsmithnjigba_sea",
         "first": "Jaxon",
         "last": "Smith-Njigba",
@@ -349,15 +358,6 @@
         "pos": "WR",
         "pts": 27.1,
         "pun": "Bryant-tastic Voyage"
-      },
-      {
-        "id": "georgepickens_dal",
-        "first": "George",
-        "last": "Pickens",
-        "team": "DAL",
-        "pos": "WR",
-        "pts": 26.3,
-        "pun": "Slim Pickens"
       },
       {
         "id": "calebdouglas_mia",
@@ -477,6 +477,15 @@
         "pun": "Riddle Me This, Ridley Me That"
       },
       {
+        "id": "jakobimeyers_jac",
+        "first": "Jakobi",
+        "last": "Meyers",
+        "team": "JAC",
+        "pos": "WR",
+        "pts": 15.6,
+        "pun": "Jakobi-Wan Kenobi"
+      },
+      {
         "id": "quentinjohnston_lac",
         "first": "Quentin",
         "last": "Johnston",
@@ -513,15 +522,6 @@
         "pun": "No Tys, Only Wins"
       },
       {
-        "id": "jakobimeyers_jac",
-        "first": "Jakobi",
-        "last": "Meyers",
-        "team": "JAC",
-        "pos": "WR",
-        "pts": 14.1,
-        "pun": "Jakobi-Wan Kenobi"
-      },
-      {
         "id": "jamarrchase_cin",
         "first": "Ja'Marr",
         "last": "Chase",
@@ -551,6 +551,15 @@
     ],
     "TE": [
       {
+        "id": "brevynspannford_dal",
+        "first": "Brevyn",
+        "last": "Spann-Ford",
+        "team": "DAL",
+        "pos": "TE",
+        "pts": 21.3,
+        "pun": "Livin' on a Spann-Ford"
+      },
+      {
         "id": "tylerwarren_ind",
         "first": "Tyler",
         "last": "Warren",
@@ -576,15 +585,6 @@
         "pos": "TE",
         "pts": 18.1,
         "pun": "Dalton Abbey"
-      },
-      {
-        "id": "brevynspannford_dal",
-        "first": "Brevyn",
-        "last": "Spann-Ford",
-        "team": "DAL",
-        "pos": "TE",
-        "pts": 15.2,
-        "pun": "Livin' on a Spann-Ford"
       },
       {
         "id": "ianthomas_lv",
@@ -661,6 +661,15 @@
     ],
     "K": [
       {
+        "id": "camlittle_jac",
+        "first": "Cam",
+        "last": "Little",
+        "team": "JAC",
+        "pos": "K",
+        "pts": 18,
+        "pun": "Cam's Excellent Adventure"
+      },
+      {
         "id": "chasemclaughlin_tb",
         "first": "Chase",
         "last": "McLaughlin",
@@ -724,15 +733,6 @@
         "pun": "All Moody, No Filler"
       },
       {
-        "id": "camlittle_jac",
-        "first": "Cam",
-        "last": "Little",
-        "team": "JAC",
-        "pos": "K",
-        "pts": 12,
-        "pun": "Cam's Excellent Adventure"
-      },
-      {
         "id": "jasonmyers_sea",
         "first": "Jason",
         "last": "Myers",
@@ -778,7 +778,7 @@
         "last": "Prescott",
         "team": "DAL",
         "pos": "QB",
-        "pts": 327.9,
+        "pts": 330,
         "pun": "The Boys Are Dak In Town"
       },
       {
@@ -859,7 +859,7 @@
         "last": "Lawrence",
         "team": "JAC",
         "pos": "QB",
-        "pts": 241.4,
+        "pts": 246.5,
         "pun": "Long Arm of the Lawrence"
       }
     ],
@@ -942,7 +942,7 @@
         "last": "Williams",
         "team": "DAL",
         "pos": "RB",
-        "pts": 247.5,
+        "pts": 248,
         "pun": "One In a Williams"
       },
       {
@@ -1014,7 +1014,7 @@
         "last": "Tuten",
         "team": "JAC",
         "pos": "RB",
-        "pts": 194.9,
+        "pts": 195.1,
         "pun": "King Tuten-khamun"
       },
       {
@@ -1160,7 +1160,7 @@
         "last": "Pickens",
         "team": "DAL",
         "pos": "WR",
-        "pts": 228.9,
+        "pts": 233.9,
         "pun": "Slim Pickens"
       },
       {
@@ -1416,7 +1416,7 @@
         "last": "Little",
         "team": "JAC",
         "pos": "K",
-        "pts": 159,
+        "pts": 165,
         "pun": "Cam's Excellent Adventure"
       },
       {
