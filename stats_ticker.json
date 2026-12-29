@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:17:14.004Z",
+  "generatedAt": "2026-12-29T05:53:45.912Z",
   "season": "2026",
   "week": 16,
   "thisWeek": {
@@ -131,6 +131,15 @@
         "pos": "RB",
         "pts": 25.7,
         "pun": "Fire and Ashton"
+      },
+      {
+        "id": "jahmyrgibbs_det",
+        "first": "Jahmyr",
+        "last": "Gibbs",
+        "team": "DET",
+        "pos": "RB",
+        "pts": 24.4,
+        "pun": "Baby Back Gibbs"
       },
       {
         "id": "audricestime_no",
@@ -320,15 +329,6 @@
         "pos": "RB",
         "pts": 10.8,
         "pun": "I Got This Icebox Where My Heart Used To Be"
-      },
-      {
-        "id": "kyrenwilliams_lar",
-        "first": "Kyren",
-        "last": "Williams",
-        "team": "LAR",
-        "pos": "RB",
-        "pts": 10.6,
-        "pun": "Williams-Sonoma Touchdowns"
       }
     ],
     "WR": [
@@ -477,6 +477,15 @@
         "pun": "Riddle Me This, Ridley Me That"
       },
       {
+        "id": "jamesonwilliams_det",
+        "first": "Jameson",
+        "last": "Williams",
+        "team": "DET",
+        "pos": "WR",
+        "pts": 16,
+        "pun": "Bottle of Jameson"
+      },
+      {
         "id": "jakobimeyers_jac",
         "first": "Jakobi",
         "last": "Meyers",
@@ -484,6 +493,15 @@
         "pos": "WR",
         "pts": 15.6,
         "pun": "Jakobi-Wan Kenobi"
+      },
+      {
+        "id": "amonrastbrown_det",
+        "first": "Amon-Ra",
+        "last": "St. Brown",
+        "team": "DET",
+        "pos": "WR",
+        "pts": 15.4,
+        "pun": "Amon Joy"
       },
       {
         "id": "quentinjohnston_lac",
@@ -529,27 +547,18 @@
         "pos": "WR",
         "pts": 14,
         "pun": "Ja'Marrvelous"
-      },
-      {
-        "id": "konatamumpfield_lar",
-        "first": "Konata",
-        "last": "Mumpfield",
-        "team": "LAR",
-        "pos": "WR",
-        "pts": 13.3,
-        "pun": "Mumpfield-tastic Voyage"
-      },
-      {
-        "id": "jakobilane_bal",
-        "first": "Ja'Kobi",
-        "last": "Lane",
-        "team": "BAL",
-        "pos": "WR",
-        "pts": 12.8,
-        "pun": "VIP Lane"
       }
     ],
     "TE": [
+      {
+        "id": "isaiahlikely_nyg",
+        "first": "Isaiah",
+        "last": "Likely",
+        "team": "NYG",
+        "pos": "TE",
+        "pts": 22.6,
+        "pun": "Isaiah & Chill"
+      },
       {
         "id": "brevynspannford_dal",
         "first": "Brevyn",
@@ -648,15 +657,6 @@
         "pos": "TE",
         "pts": 9.4,
         "pun": "Hockenson Loogies"
-      },
-      {
-        "id": "markandrews_bal",
-        "first": "Mark",
-        "last": "Andrews",
-        "team": "BAL",
-        "pos": "TE",
-        "pts": 8.9,
-        "pun": "The Andrews Show"
       }
     ],
     "K": [
@@ -827,6 +827,15 @@
         "pun": "I Married my Cousins"
       },
       {
+        "id": "jaredgoff_det",
+        "first": "Jared",
+        "last": "Goff",
+        "team": "DET",
+        "pos": "QB",
+        "pts": 269.7,
+        "pun": "I'm About To Go Goff"
+      },
+      {
         "id": "patrickmahomesii_kc",
         "first": "Patrick",
         "last": "Mahomes",
@@ -834,15 +843,6 @@
         "pos": "QB",
         "pts": 265.9,
         "pun": "Sherlock Mahomes"
-      },
-      {
-        "id": "jaredgoff_det",
-        "first": "Jared",
-        "last": "Goff",
-        "team": "DET",
-        "pos": "QB",
-        "pts": 256.7,
-        "pun": "I'm About To Go Goff"
       },
       {
         "id": "camward_ten",
@@ -870,7 +870,7 @@
         "last": "Gibbs",
         "team": "DET",
         "pos": "RB",
-        "pts": 383.1,
+        "pts": 407.5,
         "pun": "Baby Back Gibbs"
       },
       {
@@ -1110,6 +1110,15 @@
         "pun": "Ja'Marrvelous"
       },
       {
+        "id": "amonrastbrown_det",
+        "first": "Amon-Ra",
+        "last": "St. Brown",
+        "team": "DET",
+        "pos": "WR",
+        "pts": 278.8,
+        "pun": "Amon Joy"
+      },
+      {
         "id": "christianwatson_gb",
         "first": "Christian",
         "last": "Watson",
@@ -1117,15 +1126,6 @@
         "pos": "WR",
         "pts": 264.9,
         "pun": "Elementary, My Dear Watson"
-      },
-      {
-        "id": "amonrastbrown_det",
-        "first": "Amon-Ra",
-        "last": "St. Brown",
-        "team": "DET",
-        "pos": "WR",
-        "pts": 263.4,
-        "pun": "Amon Joy"
       },
       {
         "id": "tetairoamcmillan_car",
@@ -1196,8 +1196,17 @@
         "last": "Nabers",
         "team": "NYG",
         "pos": "WR",
-        "pts": 207.1,
+        "pts": 213.7,
         "pun": "Love thy Nabers"
+      },
+      {
+        "id": "jamesonwilliams_det",
+        "first": "Jameson",
+        "last": "Williams",
+        "team": "DET",
+        "pos": "WR",
+        "pts": 212.7,
+        "pun": "Bottle of Jameson"
       },
       {
         "id": "drakelondon_atl",
@@ -1216,15 +1225,6 @@
         "pos": "WR",
         "pts": 200.5,
         "pun": "WILSON!🏐"
-      },
-      {
-        "id": "jamesonwilliams_det",
-        "first": "Jameson",
-        "last": "Williams",
-        "team": "DET",
-        "pos": "WR",
-        "pts": 196.7,
-        "pun": "Bottle of Jameson"
       },
       {
         "id": "lutherburdeniii_chi",
@@ -1315,7 +1315,7 @@
         "last": "Likely",
         "team": "NYG",
         "pos": "TE",
-        "pts": 207.3,
+        "pts": 229.9,
         "pun": "Isaiah & Chill"
       },
       {
@@ -1364,6 +1364,15 @@
         "pun": "Hockenson Loogies"
       },
       {
+        "id": "samlaporta_det",
+        "first": "Sam",
+        "last": "LaPorta",
+        "team": "DET",
+        "pos": "TE",
+        "pts": 142.2,
+        "pun": "Sam LaPorta Potty"
+      },
+      {
         "id": "tylerwarren_ind",
         "first": "Tyler",
         "last": "Warren",
@@ -1380,15 +1389,6 @@
         "pos": "TE",
         "pts": 137.6,
         "pun": "Dalton Abbey"
-      },
-      {
-        "id": "samlaporta_det",
-        "first": "Sam",
-        "last": "LaPorta",
-        "team": "DET",
-        "pos": "TE",
-        "pts": 136.7,
-        "pun": "Sam LaPorta Potty"
       },
       {
         "id": "patfreiermuth_pit",
