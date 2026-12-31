@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:39:26.523Z",
+  "generatedAt": "2026-12-31T17:01:41.795Z",
   "season": "2026",
   "isLastSeason": false,
   "fantasyLeaders": {
@@ -1422,7 +1422,7 @@
         "pos": "PG",
         "pun": "The Pritchard Show",
         "gp": 2,
-        "pts": 80.6
+        "pts": 79.1
       },
       {
         "id": "joshgiddey_chi",
@@ -1614,7 +1614,17 @@
         "pos": "SG",
         "pun": "Jones-A-Palooza",
         "gp": 2,
-        "pts": 47.3
+        "pts": 48.8
+      },
+      {
+        "id": "derrickwhite_bos",
+        "first": "Derrick",
+        "last": "White",
+        "team": "BOS",
+        "pos": "SG",
+        "pun": "White'd Up and Ready",
+        "gp": 2,
+        "pts": 43.2
       },
       {
         "id": "nickeilalexanderwalker_atl",
@@ -1625,16 +1635,6 @@
         "pun": "Quarter, Dime And Nickeil Alexander-Walker",
         "gp": 1,
         "pts": 42.1
-      },
-      {
-        "id": "derrickwhite_bos",
-        "first": "Derrick",
-        "last": "White",
-        "team": "BOS",
-        "pos": "SG",
-        "pun": "White'd Up and Ready",
-        "gp": 2,
-        "pts": 41.7
       },
       {
         "id": "jalengreen_phx",
@@ -1655,16 +1655,6 @@
         "pun": "Dosunmu-A-Palooza",
         "gp": 1,
         "pts": 40.8
-      },
-      {
-        "id": "buddyhield_chi",
-        "first": "Buddy",
-        "last": "Hield",
-        "team": "CHI",
-        "pos": "SG",
-        "pun": "Hield of Dreams",
-        "gp": 2,
-        "pts": 40.4
       },
       {
         "id": "stephoncastle_sas",
@@ -1695,6 +1685,16 @@
         "pun": "Spider-Verse Mitchell",
         "gp": 1,
         "pts": 39.1
+      },
+      {
+        "id": "buddyhield_chi",
+        "first": "Buddy",
+        "last": "Hield",
+        "team": "CHI",
+        "pos": "SG",
+        "pun": "Hield of Dreams",
+        "gp": 2,
+        "pts": 38.9
       },
       {
         "id": "isaiahjoe_det",
@@ -2143,6 +2143,16 @@
         "pts": 39.8
       },
       {
+        "id": "mitchellrobinson_bos",
+        "first": "Mitchell",
+        "last": "Robinson",
+        "team": "BOS",
+        "pos": "C",
+        "pun": "Here's to You, Mitchell Robinson",
+        "gp": 2,
+        "pts": 37.9
+      },
+      {
         "id": "donovanclingan_por",
         "first": "Donovan",
         "last": "Clingan",
@@ -2151,16 +2161,6 @@
         "pun": "Donovan & Chill",
         "gp": 1,
         "pts": 37.7
-      },
-      {
-        "id": "mitchellrobinson_bos",
-        "first": "Mitchell",
-        "last": "Robinson",
-        "team": "BOS",
-        "pos": "C",
-        "pun": "Here's to You, Mitchell Robinson",
-        "gp": 2,
-        "pts": 37.1
       }
     ]
   },
@@ -2189,7 +2189,7 @@
         "pun": "The Pritchard Show",
         "gp": 2,
         "ppg": 27.5,
-        "apg": 4,
+        "apg": 3.5,
         "rpg": 4,
         "spg": 1,
         "bpg": 0
